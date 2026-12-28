@@ -4,6 +4,8 @@
 
 **GitHub 仓库**：<https://github.com/wade-123/kg-multihop-reasoning-demo>
 
+**配套论文**：[`docs/paper.pdf`](docs/paper.pdf)（[`docs/paper.docx`](docs/paper.docx)）
+
 > 这是教学原型，不是 SOTA 模型。默认语义层是确定性的 TF-IDF/字符 n-gram 代理，不调用真实大模型；配套论文中已明确说明这一边界。
 
 ![系统界面](screenshots/demo.png)
