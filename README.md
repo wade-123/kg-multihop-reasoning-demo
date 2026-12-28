@@ -23,6 +23,8 @@
 
 要求 Python 3.10+，无需 `pip install`：
 
+**Windows 最简方式：双击 `start_demo.bat`，等待浏览器自动打开。**
+
 ```bash
 python scripts/generate_data.py      # 可选：重新生成 data/kg.json 与 benchmark.json
 python scripts/run_experiments.py    # 拟合 dev，生成 results/metrics.json 等
