@@ -1,0 +1,8 @@
+# Keep binary deliverables byte-for-byte intact on Windows and Linux.
+*.docx binary
+*.pdf binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
