@@ -4,11 +4,17 @@
 
 **GitHub 仓库**：<https://github.com/wade-123/kg-multihop-reasoning-demo>
 
-**配套论文**：[`docs/paper.pdf`](docs/paper.pdf)（[`docs/paper.docx`](docs/paper.docx)）
+**配套论文**：[课程论文 Word 版](docs/202325220807_李维伦_知识图谱多跳推理技术综述与混合原型系统实现.docx)
+
+**项目运行视频**：[`项目运行视频.mp4`](docs/项目运行视频.mp4)（47.7 秒，MP4）
 
 > 这是教学原型，不是 SOTA 模型。默认语义层是确定性的 TF-IDF/字符 n-gram 代理，不调用真实大模型；配套论文中已明确说明这一边界。
 
 ![系统界面](screenshots/demo.png)
+
+## 项目运行视频
+
+[▶ 点击播放 / 下载项目运行视频](docs/项目运行视频.mp4)（47.7 秒）
 
 ## 功能
 
