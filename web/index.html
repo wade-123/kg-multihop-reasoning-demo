@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知识图谱多跳推理可视化原型：符号搜索、遗传算法重排与风险门控。">
+  <title>知识图谱多跳推理实验室</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="返回首页">
+      <span class="brand-mark" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span>
+        <strong>KG Reasoning Lab</strong>
+        <small>多跳推理 · 可解释原型</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <button class="nav-link active" data-tab="demo">推理演示</button>
+      <button class="nav-link" data-tab="benchmark">对比实验</button>
+      <button class="nav-link" data-tab="about">系统说明</button>
+    </nav>
+    <a class="repo-link" id="repo-link" href="#" target="_blank" rel="noreferrer">
+      <span class="repo-icon" aria-hidden="true">⌘</span> GitHub 仓库
+    </a>
+  </header>
+
+  <main>
+    <section class="view active" id="view-demo">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse"></span> 可复现教学原型 · 离线语义模式</p>
+          <h1>让每一步推理<br><em>都有证据可循</em></h1>
+          <p class="hero-sub">
+            把 A*、MCTS、遗传算法重排与风险门控放进同一个推理闭环。
+            给定自然语言问题，系统在知识图谱中搜索路径、校准置信度，并决定回答或拒答。
+          </p>
+        </div>
+        <div class="hero-stats" aria-label="知识图谱统计">
+          <div class="stat-card"><span id="stat-nodes">—</span><small>实体节点</small></div>
+          <div class="stat-card"><span id="stat-edges">—</span><small>有向关系</small></div>
+          <div class="stat-card"><span id="stat-modes">—</span><small>推理模式</small></div>
+        </div>
+      </div>
+
+      <div class="workspace">
+        <aside class="panel query-panel">
+          <div class="panel-heading">
+            <span class="step-index">01</span>
+            <div><h2>提出问题</h2><p>输入中文多跳问题，或从示例中选择。</p></div>
+          </div>
+          <label class="sr-only" for="query-input">问题</label>
+          <textarea id="query-input" maxlength="300" rows="3" placeholder="例如：陈静的导师获得了什么奖项？">陈静的导师获得了什么奖项？</textarea>
+          <div class="input-meta"><span>实体链接 · 类型推断 · 路径搜索</span><span id="char-count">0 / 300</span></div>
+
+          <div class="section-label">推理模式</div>
+          <div class="mode-grid" id="mode-grid" role="group" aria-label="推理模式"></div>
+
+          <button class="run-button" id="run-button">
+            <span class="run-icon" aria-hidden="true">→</span>
+            <span class="run-text">开始推理</span>
+            <span class="run-hint">Enter ↵</span>
+          </button>
+
+          <div class="section-label sample-label">试试这些问题</div>
+          <div class="sample-list" id="sample-list"></div>
+        </aside>
+
+        <section class="panel result-panel" aria-live="polite">
+          <div class="result-top">
+            <div class="answer-block">
+              <span class="step-index">02</span>
+              <div>
+                <p class="answer-kicker" id="answer-kicker">等待推理</p>
+                <div class="answer-value" id="answer-value">—</div>
+                <p class="answer-sub" id="answer-sub">系统将给出答案、证据链与风险标记。</p>
+              </div>
+            </div>
+            <div class="confidence-wrap">
+              <div class="confidence-ring" id="confidence-ring" style="--p:0">
+                <div><strong id="confidence-value">—</strong><small>置信度</small></div>
+              </div>
+              <span class="mode-tag" id="mode-tag">完整混合推理</span>
+            </div>
+          </div>
+
+          <div class="flags" id="flags"></div>
+
+          <div class="graph-shell">
+            <div class="graph-toolbar">
+              <div><span class="section-label">证据路径</span><span class="graph-caption" id="graph-caption">高亮节点为最终答案</span></div>
+              <div class="legend">
+                <span><i class="dot person"></i>学者</span>
+                <span><i class="dot institution"></i>机构</span>
+                <span><i class="dot award"></i>奖项</span>
+                <span><i class="dot other"></i>其他</span>
+              </div>
+            </div>
+            <div class="graph-stage" id="graph-stage">
+              <div class="empty-graph">
+                <div class="constellation" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                <p>提交问题后，这里将呈现可追溯的推理路径。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="explain-box">
+            <span class="explain-label">解释</span>
+            <p id="explanation">尚未开始推理。</p>
+          </div>
+
+          <div class="lower-grid">
+            <div>
+              <div class="section-label">证据链</div>
+              <div class="evidence-list" id="evidence-list">
+                <p class="muted">暂无证据。</p>
+              </div>
+            </div>
+            <div>
+              <div class="section-label">候选排序</div>
+              <div class="rank-list" id="rank-list">
+                <p class="muted">暂无候选。</p>
+              </div>
+            </div>
+          </div>
+          <div class="trace-line" id="trace-line"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="view" id="view-benchmark">
+      <div class="page-head">
+        <p class="eyebrow">KG-MultiHop-Mini v1 · 合成基准</p>
+        <h1>把“会答题”拆成<em>可比较的指标</em></h1>
+        <p>128 条固定测试查询（96 条可答、32 条不可答）。模型只在 28 条开发查询上拟合，测试集仅用于最终比较。基准规模很小，结论仅用于验证工程闭环。</p>
+      </div>
+      <div class="metric-cards" id="metric-cards"></div>
+      <div class="benchmark-grid">
+        <div class="panel">
+          <div class="panel-heading"><span class="step-index">A</span><div><h2>方法对比</h2><p>Hit@1 越高越好；幻觉率越低越好。</p></div></div>
+          <div class="table-wrap">
+            <table class="metric-table" id="metric-table">
+              <thead><tr><th>方法</th><th>Hit@1</th><th>MRR</th><th>不可答拒答</th><th>幻觉率</th><th>选择性准确率</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-heading"><span class="step-index">B</span><div><h2>关键指标</h2><p>从左到右为方法逐步增强。</p></div></div>
+          <div id="bar-chart" class="bar-chart"></div>
+        </div>
+      </div>
+      <div class="notice">
+        <strong>如何解读这组数字</strong>
+        <p>这是模板生成的、仅有 73 个实体和 166 条边的教学图谱，不是 WebQSP、MetaQA 等真实公开基准。合成数据上的满分只说明模块按预期工作，不能证明真实开放世界性能。论文中已将其列为限制。</p>
+      </div>
+    </section>
+
+    <section class="view" id="view-about">
+      <div class="page-head">
+        <p class="eyebrow">Architecture & Reproducibility</p>
+        <h1>一个闭环，<em>五个可替换模块</em></h1>
+        <p>项目只用 Python 标准库实现后端与检索算法，前端为原生 HTML/CSS/JavaScript。无 API Key、无外部模型下载即可复现全部结果。</p>
+      </div>
+      <div class="architecture-flow">
+        <div class="arch-card"><span>01</span><h3>查询理解</h3><p>实体链接、目标类型推断、关系线索抽取。</p></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-card"><span>02</span><h3>混合搜索</h3><p>贪心、Beam、加权 A*、MCTS 生成候选路径。</p></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-card"><span>03</span><h3>语义重排</h3><p>TF-IDF 语义、覆盖度、对比边界、顺序一致性。</p></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-card"><span>04</span><h3>小样本校准</h3><p>GA 进化权重，Platt 校准候选正确概率。</p></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-card"><span>05</span><h3>风险门控</h3><p>低置信、关系错序与弱对比证据触发拒答。</p></div>
+      </div>
+      <div class="about-grid">
+        <div class="panel">
+          <h2>本地运行</h2>
+          <pre><code>python scripts/generate_data.py
+python scripts/run_experiments.py
+python app.py
+# 打开 http://127.0.0.1:8765</code></pre>
+          <p class="muted">要求 Python 3.10+；不需要 pip 安装依赖。</p>
+        </div>
+        <div class="panel">
+          <h2>项目结构</h2>
+          <pre><code>kgrag/       核心算法与评测
+data/        合成知识图谱与基准
+scripts/     数据生成、实验入口
+web/         单页可视化前端
+tests/       标准库 unittest
+results/     指标、模型与逐题结果</code></pre>
+        </div>
+      </div>
+      <div class="notice">
+        <strong>诚实的边界</strong>
+        <p>原型默认使用确定性离线语义代理，不调用真实大模型；“大模型语义引导”在论文中作为技术演进与可替换接口讨论。生产环境应替换为真实 KBQA 数据、向量/图数据库与受控 LLM，并补充人工评估与安全红队测试。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>KG Reasoning Lab · 人工智能课程论文配套系统</span>
+    <span>离线优先 · 可复现 · 可解释</span>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
+

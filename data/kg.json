@@ -1,0 +1,1445 @@
+{
+  "meta": {
+    "name": "粤港澳大湾区科研合作教学图谱",
+    "synthetic": true,
+    "description": "Deterministic tiny KG for reproducible multi-hop reasoning demos."
+  },
+  "nodes": [
+    {
+      "id": "city_gz",
+      "name": "广州",
+      "type": "city",
+      "description": "广州是粤港澳大湾区的一座城市"
+    },
+    {
+      "id": "city_sz",
+      "name": "深圳",
+      "type": "city",
+      "description": "深圳是粤港澳大湾区的一座城市"
+    },
+    {
+      "id": "city_zh",
+      "name": "珠海",
+      "type": "city",
+      "description": "珠海是粤港澳大湾区的一座城市"
+    },
+    {
+      "id": "city_fs",
+      "name": "佛山",
+      "type": "city",
+      "description": "佛山是粤港澳大湾区的一座城市"
+    },
+    {
+      "id": "city_dg",
+      "name": "东莞",
+      "type": "city",
+      "description": "东莞是粤港澳大湾区的一座城市"
+    },
+    {
+      "id": "city_zs",
+      "name": "中山",
+      "type": "city",
+      "description": "中山是粤港澳大湾区的一座城市"
+    },
+    {
+      "id": "city_hz",
+      "name": "惠州",
+      "type": "city",
+      "description": "惠州是粤港澳大湾区的一座城市"
+    },
+    {
+      "id": "city_jm",
+      "name": "江门",
+      "type": "city",
+      "description": "江门是粤港澳大湾区的一座城市"
+    },
+    {
+      "id": "field_kg",
+      "name": "知识图谱",
+      "type": "field",
+      "description": "知识图谱方向关注实体关系抽取、知识表示与多跳推理"
+    },
+    {
+      "id": "field_nlp",
+      "name": "自然语言处理",
+      "type": "field",
+      "description": "自然语言处理方向关注机器翻译、语义理解与信息抽取"
+    },
+    {
+      "id": "field_cv",
+      "name": "计算机视觉",
+      "type": "field",
+      "description": "计算机视觉方向关注图像识别、目标检测与视频理解"
+    },
+    {
+      "id": "field_sec",
+      "name": "网络安全",
+      "type": "field",
+      "description": "网络安全方向关注入侵检测、流量分析与隐私保护"
+    },
+    {
+      "id": "field_se",
+      "name": "软件工程",
+      "type": "field",
+      "description": "软件工程方向关注缺陷预测、程序修复与软件测试"
+    },
+    {
+      "id": "field_ml",
+      "name": "机器学习",
+      "type": "field",
+      "description": "机器学习方向关注小样本学习、联邦学习与元学习"
+    },
+    {
+      "id": "field_dm",
+      "name": "数据挖掘",
+      "type": "field",
+      "description": "数据挖掘方向关注聚类分析、推荐系统与图数据挖掘"
+    },
+    {
+      "id": "inst_zn",
+      "name": "华南智能研究院",
+      "type": "institution",
+      "description": "位于广州的智能技术研究机构"
+    },
+    {
+      "id": "inst_ln",
+      "name": "岭南数据科学实验室",
+      "type": "institution",
+      "description": "位于广州的数据科学实验室"
+    },
+    {
+      "id": "inst_sz",
+      "name": "深圳视觉计算中心",
+      "type": "institution",
+      "description": "位于深圳的视觉计算研究机构"
+    },
+    {
+      "id": "inst_pc",
+      "name": "鹏城网络空间研究院",
+      "type": "institution",
+      "description": "位于深圳的网络空间安全研究院"
+    },
+    {
+      "id": "inst_zh",
+      "name": "珠海软件工程研究所",
+      "type": "institution",
+      "description": "位于珠海的软件工程研究所"
+    },
+    {
+      "id": "inst_fs",
+      "name": "佛山智能制造学院",
+      "type": "institution",
+      "description": "位于佛山的智能制造学院"
+    },
+    {
+      "id": "inst_dg",
+      "name": "东莞大数据实验室",
+      "type": "institution",
+      "description": "位于东莞的大数据实验室"
+    },
+    {
+      "id": "inst_zs",
+      "name": "中山语言计算中心",
+      "type": "institution",
+      "description": "位于中山的语言计算研究中心"
+    },
+    {
+      "id": "award_ny",
+      "name": "南粤青年科技奖",
+      "type": "award",
+      "description": "南粤青年科技奖是面向科研人员的学术奖励"
+    },
+    {
+      "id": "award_ln",
+      "name": "岭南优秀论文奖",
+      "type": "award",
+      "description": "岭南优秀论文奖是面向科研人员的学术奖励"
+    },
+    {
+      "id": "award_zj",
+      "name": "珠江技术创新奖",
+      "type": "award",
+      "description": "珠江技术创新奖是面向科研人员的学术奖励"
+    },
+    {
+      "id": "award_sc",
+      "name": "穗城人工智能奖",
+      "type": "award",
+      "description": "穗城人工智能奖是面向科研人员的学术奖励"
+    },
+    {
+      "id": "award_gd",
+      "name": "广东软件工程奖",
+      "type": "award",
+      "description": "广东软件工程奖是面向科研人员的学术奖励"
+    },
+    {
+      "id": "award_yc",
+      "name": "羊城数据科学奖",
+      "type": "award",
+      "description": "羊城数据科学奖是面向科研人员的学术奖励"
+    },
+    {
+      "id": "venue_ai",
+      "name": "中国人工智能大会",
+      "type": "venue",
+      "description": "人工智能领域的学术会议"
+    },
+    {
+      "id": "venue_nlp",
+      "name": "语言处理前沿会议",
+      "type": "venue",
+      "description": "自然语言处理领域的学术会议"
+    },
+    {
+      "id": "venue_vision",
+      "name": "视觉计算学报",
+      "type": "venue",
+      "description": "计算机视觉领域的学术期刊"
+    },
+    {
+      "id": "venue_sec",
+      "name": "网络安全实践研讨会",
+      "type": "venue",
+      "description": "网络安全领域的学术会议"
+    },
+    {
+      "id": "venue_se",
+      "name": "软件工程案例大会",
+      "type": "venue",
+      "description": "软件工程领域的学术会议"
+    },
+    {
+      "id": "venue_ml",
+      "name": "机器学习前沿论坛",
+      "type": "venue",
+      "description": "机器学习领域的学术论坛"
+    },
+    {
+      "id": "venue_dm",
+      "name": "数据智能论坛",
+      "type": "venue",
+      "description": "数据挖掘领域的学术论坛"
+    },
+    {
+      "id": "venue_data",
+      "name": "数据挖掘进展会议",
+      "type": "venue",
+      "description": "数据挖掘与大数据领域的会议"
+    },
+    {
+      "id": "p_zhangwei",
+      "name": "张伟",
+      "type": "person",
+      "description": "张伟是研究知识图谱与多跳推理的学者"
+    },
+    {
+      "id": "p_lina",
+      "name": "李娜",
+      "type": "person",
+      "description": "李娜是研究数据挖掘与推荐系统的学者"
+    },
+    {
+      "id": "p_wangqiang",
+      "name": "王强",
+      "type": "person",
+      "description": "王强是研究计算机视觉与视频理解的学者"
+    },
+    {
+      "id": "p_liuyang",
+      "name": "刘洋",
+      "type": "person",
+      "description": "刘洋是研究网络安全与入侵检测的学者"
+    },
+    {
+      "id": "p_chenjing",
+      "name": "陈静",
+      "type": "person",
+      "description": "陈静是研究神经机器翻译与语义理解的学者"
+    },
+    {
+      "id": "p_zhaolei",
+      "name": "赵磊",
+      "type": "person",
+      "description": "赵磊是研究知识图谱问答与关系抽取的学者"
+    },
+    {
+      "id": "p_sunyue",
+      "name": "孙悦",
+      "type": "person",
+      "description": "孙悦是研究推荐系统与图数据挖掘的学者"
+    },
+    {
+      "id": "p_zhouhang",
+      "name": "周航",
+      "type": "person",
+      "description": "周航是研究小样本学习与联邦学习的学者"
+    },
+    {
+      "id": "p_wuting",
+      "name": "吴婷",
+      "type": "person",
+      "description": "吴婷是研究动作识别与多模态理解的学者"
+    },
+    {
+      "id": "p_zhengkai",
+      "name": "郑凯",
+      "type": "person",
+      "description": "郑凯是研究软件缺陷预测与程序修复的学者"
+    },
+    {
+      "id": "p_fengxue",
+      "name": "冯雪",
+      "type": "person",
+      "description": "冯雪是研究加密流量分析与隐私计算的学者"
+    },
+    {
+      "id": "p_hejun",
+      "name": "何俊",
+      "type": "person",
+      "description": "何俊是研究对话理解与多语言信息抽取的学者"
+    },
+    {
+      "id": "paper_p_zhangwei_1",
+      "name": "基于知识图谱多跳推理的知识图谱方法",
+      "type": "paper",
+      "description": "张伟撰写的关于基于知识图谱多跳推理的知识图谱方法的论文"
+    },
+    {
+      "id": "paper_p_zhangwei_2",
+      "name": "面向时序知识图谱补全的知识图谱研究",
+      "type": "paper",
+      "description": "张伟撰写的关于面向时序知识图谱补全的知识图谱的论文"
+    },
+    {
+      "id": "paper_p_lina_1",
+      "name": "基于高维数据聚类的数据挖掘方法",
+      "type": "paper",
+      "description": "李娜撰写的关于基于高维数据聚类的数据挖掘方法的论文"
+    },
+    {
+      "id": "paper_p_lina_2",
+      "name": "面向可解释数据挖掘的数据挖掘研究",
+      "type": "paper",
+      "description": "李娜撰写的关于面向可解释数据挖掘的数据挖掘的论文"
+    },
+    {
+      "id": "paper_p_wangqiang_1",
+      "name": "基于细粒度视觉识别的计算机视觉方法",
+      "type": "paper",
+      "description": "王强撰写的关于基于细粒度视觉识别的计算机视觉方法的论文"
+    },
+    {
+      "id": "paper_p_wangqiang_2",
+      "name": "面向跨域目标检测的计算机视觉研究",
+      "type": "paper",
+      "description": "王强撰写的关于面向跨域目标检测的计算机视觉的论文"
+    },
+    {
+      "id": "paper_p_liuyang_1",
+      "name": "基于入侵检测与响应的网络安全方法",
+      "type": "paper",
+      "description": "刘洋撰写的关于基于入侵检测与响应的网络安全方法的论文"
+    },
+    {
+      "id": "paper_p_liuyang_2",
+      "name": "面向软件供应链安全的网络安全研究",
+      "type": "paper",
+      "description": "刘洋撰写的关于面向软件供应链安全的网络安全的论文"
+    },
+    {
+      "id": "paper_p_chenjing_1",
+      "name": "基于低资源神经机器翻译的自然语言处理方法",
+      "type": "paper",
+      "description": "陈静撰写的关于基于低资源神经机器翻译的自然语言处理方法的论文"
+    },
+    {
+      "id": "paper_p_chenjing_2",
+      "name": "面向语义角色标注的自然语言处理研究",
+      "type": "paper",
+      "description": "陈静撰写的关于面向语义角色标注的自然语言处理的论文"
+    },
+    {
+      "id": "paper_p_zhaolei_1",
+      "name": "基于知识图谱问答的知识图谱方法",
+      "type": "paper",
+      "description": "赵磊撰写的关于基于知识图谱问答的知识图谱方法的论文"
+    },
+    {
+      "id": "paper_p_zhaolei_2",
+      "name": "面向实体关系抽取的知识图谱研究",
+      "type": "paper",
+      "description": "赵磊撰写的关于面向实体关系抽取的知识图谱的论文"
+    },
+    {
+      "id": "paper_p_sunyue_1",
+      "name": "基于推荐系统去偏的数据挖掘方法",
+      "type": "paper",
+      "description": "孙悦撰写的关于基于推荐系统去偏的数据挖掘方法的论文"
+    },
+    {
+      "id": "paper_p_sunyue_2",
+      "name": "面向图数据挖掘的数据挖掘研究",
+      "type": "paper",
+      "description": "孙悦撰写的关于面向图数据挖掘的数据挖掘的论文"
+    },
+    {
+      "id": "paper_p_zhouhang_1",
+      "name": "基于小样本元学习的机器学习方法",
+      "type": "paper",
+      "description": "周航撰写的关于基于小样本元学习的机器学习方法的论文"
+    },
+    {
+      "id": "paper_p_zhouhang_2",
+      "name": "面向联邦机器学习的机器学习研究",
+      "type": "paper",
+      "description": "周航撰写的关于面向联邦机器学习的机器学习的论文"
+    },
+    {
+      "id": "paper_p_wuting_1",
+      "name": "基于视频动作识别的计算机视觉方法",
+      "type": "paper",
+      "description": "吴婷撰写的关于基于视频动作识别的计算机视觉方法的论文"
+    },
+    {
+      "id": "paper_p_wuting_2",
+      "name": "面向多模态视觉理解的计算机视觉研究",
+      "type": "paper",
+      "description": "吴婷撰写的关于面向多模态视觉理解的计算机视觉的论文"
+    },
+    {
+      "id": "paper_p_zhengkai_1",
+      "name": "基于软件缺陷预测的软件工程方法",
+      "type": "paper",
+      "description": "郑凯撰写的关于基于软件缺陷预测的软件工程方法的论文"
+    },
+    {
+      "id": "paper_p_zhengkai_2",
+      "name": "面向程序自动修复的软件工程研究",
+      "type": "paper",
+      "description": "郑凯撰写的关于面向程序自动修复的软件工程的论文"
+    },
+    {
+      "id": "paper_p_fengxue_1",
+      "name": "基于加密流量分析的网络安全方法",
+      "type": "paper",
+      "description": "冯雪撰写的关于基于加密流量分析的网络安全方法的论文"
+    },
+    {
+      "id": "paper_p_fengxue_2",
+      "name": "面向隐私保护计算的网络安全研究",
+      "type": "paper",
+      "description": "冯雪撰写的关于面向隐私保护计算的网络安全的论文"
+    },
+    {
+      "id": "paper_p_hejun_1",
+      "name": "基于对话语义理解的自然语言处理方法",
+      "type": "paper",
+      "description": "何俊撰写的关于基于对话语义理解的自然语言处理方法的论文"
+    },
+    {
+      "id": "paper_p_hejun_2",
+      "name": "面向多语言信息抽取的自然语言处理研究",
+      "type": "paper",
+      "description": "何俊撰写的关于面向多语言信息抽取的自然语言处理的论文"
+    }
+  ],
+  "edges": [
+    {
+      "source": "inst_zn",
+      "relation": "位于",
+      "target": "city_gz",
+      "evidence": "华南智能研究院位于广州"
+    },
+    {
+      "source": "inst_ln",
+      "relation": "位于",
+      "target": "city_gz",
+      "evidence": "岭南数据科学实验室位于广州"
+    },
+    {
+      "source": "inst_sz",
+      "relation": "位于",
+      "target": "city_sz",
+      "evidence": "深圳视觉计算中心位于深圳"
+    },
+    {
+      "source": "inst_pc",
+      "relation": "位于",
+      "target": "city_sz",
+      "evidence": "鹏城网络空间研究院位于深圳"
+    },
+    {
+      "source": "inst_zh",
+      "relation": "位于",
+      "target": "city_zh",
+      "evidence": "珠海软件工程研究所位于珠海"
+    },
+    {
+      "source": "inst_fs",
+      "relation": "位于",
+      "target": "city_fs",
+      "evidence": "佛山智能制造学院位于佛山"
+    },
+    {
+      "source": "inst_dg",
+      "relation": "位于",
+      "target": "city_dg",
+      "evidence": "东莞大数据实验室位于东莞"
+    },
+    {
+      "source": "inst_zs",
+      "relation": "位于",
+      "target": "city_zs",
+      "evidence": "中山语言计算中心位于中山"
+    },
+    {
+      "source": "venue_ai",
+      "relation": "主办方",
+      "target": "inst_zn",
+      "evidence": "中国人工智能大会的主办方是华南智能研究院"
+    },
+    {
+      "source": "venue_nlp",
+      "relation": "主办方",
+      "target": "inst_zs",
+      "evidence": "语言处理前沿会议的主办方是中山语言计算中心"
+    },
+    {
+      "source": "venue_vision",
+      "relation": "主办方",
+      "target": "inst_sz",
+      "evidence": "视觉计算学报的主办方是深圳视觉计算中心"
+    },
+    {
+      "source": "venue_sec",
+      "relation": "主办方",
+      "target": "inst_pc",
+      "evidence": "网络安全实践研讨会的主办方是鹏城网络空间研究院"
+    },
+    {
+      "source": "venue_se",
+      "relation": "主办方",
+      "target": "inst_zh",
+      "evidence": "软件工程案例大会的主办方是珠海软件工程研究所"
+    },
+    {
+      "source": "venue_ml",
+      "relation": "主办方",
+      "target": "inst_fs",
+      "evidence": "机器学习前沿论坛的主办方是佛山智能制造学院"
+    },
+    {
+      "source": "venue_dm",
+      "relation": "主办方",
+      "target": "inst_ln",
+      "evidence": "数据智能论坛的主办方是岭南数据科学实验室"
+    },
+    {
+      "source": "venue_data",
+      "relation": "主办方",
+      "target": "inst_dg",
+      "evidence": "数据挖掘进展会议的主办方是东莞大数据实验室"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "就职于",
+      "target": "inst_zn",
+      "evidence": "张伟就职于华南智能研究院"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "研究领域",
+      "target": "field_kg",
+      "evidence": "张伟的研究领域是知识图谱"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "获得奖项",
+      "target": "award_ny",
+      "evidence": "张伟获得了南粤青年科技奖"
+    },
+    {
+      "source": "p_lina",
+      "relation": "就职于",
+      "target": "inst_ln",
+      "evidence": "李娜就职于岭南数据科学实验室"
+    },
+    {
+      "source": "p_lina",
+      "relation": "研究领域",
+      "target": "field_dm",
+      "evidence": "李娜的研究领域是数据挖掘"
+    },
+    {
+      "source": "p_lina",
+      "relation": "获得奖项",
+      "target": "award_yc",
+      "evidence": "李娜获得了羊城数据科学奖"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "就职于",
+      "target": "inst_sz",
+      "evidence": "王强就职于深圳视觉计算中心"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "研究领域",
+      "target": "field_cv",
+      "evidence": "王强的研究领域是计算机视觉"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "获得奖项",
+      "target": "award_sc",
+      "evidence": "王强获得了穗城人工智能奖"
+    },
+    {
+      "source": "p_liuyang",
+      "relation": "就职于",
+      "target": "inst_pc",
+      "evidence": "刘洋就职于鹏城网络空间研究院"
+    },
+    {
+      "source": "p_liuyang",
+      "relation": "研究领域",
+      "target": "field_sec",
+      "evidence": "刘洋的研究领域是网络安全"
+    },
+    {
+      "source": "p_liuyang",
+      "relation": "获得奖项",
+      "target": "award_gd",
+      "evidence": "刘洋获得了广东软件工程奖"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "就职于",
+      "target": "inst_ln",
+      "evidence": "陈静就职于岭南数据科学实验室"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "研究领域",
+      "target": "field_nlp",
+      "evidence": "陈静的研究领域是自然语言处理"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "获得奖项",
+      "target": "award_ln",
+      "evidence": "陈静获得了岭南优秀论文奖"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "导师",
+      "target": "p_zhangwei",
+      "evidence": "陈静的导师是张伟"
+    },
+    {
+      "source": "p_zhaolei",
+      "relation": "就职于",
+      "target": "inst_zn",
+      "evidence": "赵磊就职于华南智能研究院"
+    },
+    {
+      "source": "p_zhaolei",
+      "relation": "研究领域",
+      "target": "field_kg",
+      "evidence": "赵磊的研究领域是知识图谱"
+    },
+    {
+      "source": "p_zhaolei",
+      "relation": "获得奖项",
+      "target": "award_zj",
+      "evidence": "赵磊获得了珠江技术创新奖"
+    },
+    {
+      "source": "p_zhaolei",
+      "relation": "导师",
+      "target": "p_zhangwei",
+      "evidence": "赵磊的导师是张伟"
+    },
+    {
+      "source": "p_sunyue",
+      "relation": "就职于",
+      "target": "inst_dg",
+      "evidence": "孙悦就职于东莞大数据实验室"
+    },
+    {
+      "source": "p_sunyue",
+      "relation": "研究领域",
+      "target": "field_dm",
+      "evidence": "孙悦的研究领域是数据挖掘"
+    },
+    {
+      "source": "p_sunyue",
+      "relation": "获得奖项",
+      "target": "award_ln",
+      "evidence": "孙悦获得了岭南优秀论文奖"
+    },
+    {
+      "source": "p_sunyue",
+      "relation": "导师",
+      "target": "p_lina",
+      "evidence": "孙悦的导师是李娜"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "就职于",
+      "target": "inst_ln",
+      "evidence": "周航就职于岭南数据科学实验室"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "研究领域",
+      "target": "field_ml",
+      "evidence": "周航的研究领域是机器学习"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "获得奖项",
+      "target": "award_yc",
+      "evidence": "周航获得了羊城数据科学奖"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "导师",
+      "target": "p_lina",
+      "evidence": "周航的导师是李娜"
+    },
+    {
+      "source": "p_wuting",
+      "relation": "就职于",
+      "target": "inst_sz",
+      "evidence": "吴婷就职于深圳视觉计算中心"
+    },
+    {
+      "source": "p_wuting",
+      "relation": "研究领域",
+      "target": "field_cv",
+      "evidence": "吴婷的研究领域是计算机视觉"
+    },
+    {
+      "source": "p_wuting",
+      "relation": "获得奖项",
+      "target": "award_ny",
+      "evidence": "吴婷获得了南粤青年科技奖"
+    },
+    {
+      "source": "p_wuting",
+      "relation": "导师",
+      "target": "p_wangqiang",
+      "evidence": "吴婷的导师是王强"
+    },
+    {
+      "source": "p_zhengkai",
+      "relation": "就职于",
+      "target": "inst_zh",
+      "evidence": "郑凯就职于珠海软件工程研究所"
+    },
+    {
+      "source": "p_zhengkai",
+      "relation": "研究领域",
+      "target": "field_se",
+      "evidence": "郑凯的研究领域是软件工程"
+    },
+    {
+      "source": "p_zhengkai",
+      "relation": "获得奖项",
+      "target": "award_zj",
+      "evidence": "郑凯获得了珠江技术创新奖"
+    },
+    {
+      "source": "p_zhengkai",
+      "relation": "导师",
+      "target": "p_wangqiang",
+      "evidence": "郑凯的导师是王强"
+    },
+    {
+      "source": "p_fengxue",
+      "relation": "就职于",
+      "target": "inst_pc",
+      "evidence": "冯雪就职于鹏城网络空间研究院"
+    },
+    {
+      "source": "p_fengxue",
+      "relation": "研究领域",
+      "target": "field_sec",
+      "evidence": "冯雪的研究领域是网络安全"
+    },
+    {
+      "source": "p_fengxue",
+      "relation": "获得奖项",
+      "target": "award_gd",
+      "evidence": "冯雪获得了广东软件工程奖"
+    },
+    {
+      "source": "p_fengxue",
+      "relation": "导师",
+      "target": "p_liuyang",
+      "evidence": "冯雪的导师是刘洋"
+    },
+    {
+      "source": "p_hejun",
+      "relation": "就职于",
+      "target": "inst_zs",
+      "evidence": "何俊就职于中山语言计算中心"
+    },
+    {
+      "source": "p_hejun",
+      "relation": "研究领域",
+      "target": "field_nlp",
+      "evidence": "何俊的研究领域是自然语言处理"
+    },
+    {
+      "source": "p_hejun",
+      "relation": "获得奖项",
+      "target": "award_sc",
+      "evidence": "何俊获得了穗城人工智能奖"
+    },
+    {
+      "source": "p_hejun",
+      "relation": "导师",
+      "target": "p_liuyang",
+      "evidence": "何俊的导师是刘洋"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "合作关系",
+      "target": "p_chenjing",
+      "evidence": "张伟与陈静合作发表论文"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "合作关系",
+      "target": "p_zhangwei",
+      "evidence": "陈静与张伟合作发表论文"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "合作关系",
+      "target": "p_zhaolei",
+      "evidence": "张伟与赵磊合作发表论文"
+    },
+    {
+      "source": "p_zhaolei",
+      "relation": "合作关系",
+      "target": "p_zhangwei",
+      "evidence": "赵磊与张伟合作发表论文"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "合作关系",
+      "target": "p_lina",
+      "evidence": "张伟与李娜合作发表论文"
+    },
+    {
+      "source": "p_lina",
+      "relation": "合作关系",
+      "target": "p_zhangwei",
+      "evidence": "李娜与张伟合作发表论文"
+    },
+    {
+      "source": "p_lina",
+      "relation": "合作关系",
+      "target": "p_sunyue",
+      "evidence": "李娜与孙悦合作发表论文"
+    },
+    {
+      "source": "p_sunyue",
+      "relation": "合作关系",
+      "target": "p_lina",
+      "evidence": "孙悦与李娜合作发表论文"
+    },
+    {
+      "source": "p_lina",
+      "relation": "合作关系",
+      "target": "p_zhouhang",
+      "evidence": "李娜与周航合作发表论文"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "合作关系",
+      "target": "p_lina",
+      "evidence": "周航与李娜合作发表论文"
+    },
+    {
+      "source": "p_lina",
+      "relation": "合作关系",
+      "target": "p_wangqiang",
+      "evidence": "李娜与王强合作发表论文"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "合作关系",
+      "target": "p_lina",
+      "evidence": "王强与李娜合作发表论文"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "合作关系",
+      "target": "p_wuting",
+      "evidence": "王强与吴婷合作发表论文"
+    },
+    {
+      "source": "p_wuting",
+      "relation": "合作关系",
+      "target": "p_wangqiang",
+      "evidence": "吴婷与王强合作发表论文"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "合作关系",
+      "target": "p_zhengkai",
+      "evidence": "王强与郑凯合作发表论文"
+    },
+    {
+      "source": "p_zhengkai",
+      "relation": "合作关系",
+      "target": "p_wangqiang",
+      "evidence": "郑凯与王强合作发表论文"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "合作关系",
+      "target": "p_zhangwei",
+      "evidence": "王强与张伟合作发表论文"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "合作关系",
+      "target": "p_wangqiang",
+      "evidence": "张伟与王强合作发表论文"
+    },
+    {
+      "source": "p_liuyang",
+      "relation": "合作关系",
+      "target": "p_fengxue",
+      "evidence": "刘洋与冯雪合作发表论文"
+    },
+    {
+      "source": "p_fengxue",
+      "relation": "合作关系",
+      "target": "p_liuyang",
+      "evidence": "冯雪与刘洋合作发表论文"
+    },
+    {
+      "source": "p_liuyang",
+      "relation": "合作关系",
+      "target": "p_hejun",
+      "evidence": "刘洋与何俊合作发表论文"
+    },
+    {
+      "source": "p_hejun",
+      "relation": "合作关系",
+      "target": "p_liuyang",
+      "evidence": "何俊与刘洋合作发表论文"
+    },
+    {
+      "source": "p_liuyang",
+      "relation": "合作关系",
+      "target": "p_lina",
+      "evidence": "刘洋与李娜合作发表论文"
+    },
+    {
+      "source": "p_lina",
+      "relation": "合作关系",
+      "target": "p_liuyang",
+      "evidence": "李娜与刘洋合作发表论文"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "合作关系",
+      "target": "p_hejun",
+      "evidence": "陈静与何俊合作发表论文"
+    },
+    {
+      "source": "p_hejun",
+      "relation": "合作关系",
+      "target": "p_chenjing",
+      "evidence": "何俊与陈静合作发表论文"
+    },
+    {
+      "source": "p_zhaolei",
+      "relation": "合作关系",
+      "target": "p_zhouhang",
+      "evidence": "赵磊与周航合作发表论文"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "合作关系",
+      "target": "p_zhaolei",
+      "evidence": "周航与赵磊合作发表论文"
+    },
+    {
+      "source": "p_sunyue",
+      "relation": "合作关系",
+      "target": "p_wuting",
+      "evidence": "孙悦与吴婷合作发表论文"
+    },
+    {
+      "source": "p_wuting",
+      "relation": "合作关系",
+      "target": "p_sunyue",
+      "evidence": "吴婷与孙悦合作发表论文"
+    },
+    {
+      "source": "p_fengxue",
+      "relation": "合作关系",
+      "target": "p_zhengkai",
+      "evidence": "冯雪与郑凯合作发表论文"
+    },
+    {
+      "source": "p_zhengkai",
+      "relation": "合作关系",
+      "target": "p_fengxue",
+      "evidence": "郑凯与冯雪合作发表论文"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "合作关系",
+      "target": "p_chenjing",
+      "evidence": "周航与陈静合作发表论文"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "合作关系",
+      "target": "p_zhouhang",
+      "evidence": "陈静与周航合作发表论文"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "发表论文",
+      "target": "paper_p_zhangwei_1",
+      "evidence": "张伟发表了论文《基于知识图谱多跳推理的知识图谱方法》"
+    },
+    {
+      "source": "paper_p_zhangwei_1",
+      "relation": "论文主题",
+      "target": "field_kg",
+      "evidence": "论文《基于知识图谱多跳推理的知识图谱方法》的主题属于知识图谱"
+    },
+    {
+      "source": "paper_p_zhangwei_1",
+      "relation": "发表于",
+      "target": "venue_ai",
+      "evidence": "论文《基于知识图谱多跳推理的知识图谱方法》发表于中国人工智能大会"
+    },
+    {
+      "source": "p_zhangwei",
+      "relation": "发表论文",
+      "target": "paper_p_zhangwei_2",
+      "evidence": "张伟发表了论文《面向时序知识图谱补全的知识图谱研究》"
+    },
+    {
+      "source": "paper_p_zhangwei_2",
+      "relation": "论文主题",
+      "target": "field_kg",
+      "evidence": "论文《面向时序知识图谱补全的知识图谱研究》的主题属于知识图谱"
+    },
+    {
+      "source": "paper_p_zhangwei_2",
+      "relation": "发表于",
+      "target": "venue_ai",
+      "evidence": "论文《面向时序知识图谱补全的知识图谱研究》发表于中国人工智能大会"
+    },
+    {
+      "source": "p_lina",
+      "relation": "发表论文",
+      "target": "paper_p_lina_1",
+      "evidence": "李娜发表了论文《基于高维数据聚类的数据挖掘方法》"
+    },
+    {
+      "source": "paper_p_lina_1",
+      "relation": "论文主题",
+      "target": "field_dm",
+      "evidence": "论文《基于高维数据聚类的数据挖掘方法》的主题属于数据挖掘"
+    },
+    {
+      "source": "paper_p_lina_1",
+      "relation": "发表于",
+      "target": "venue_dm",
+      "evidence": "论文《基于高维数据聚类的数据挖掘方法》发表于数据智能论坛"
+    },
+    {
+      "source": "p_lina",
+      "relation": "发表论文",
+      "target": "paper_p_lina_2",
+      "evidence": "李娜发表了论文《面向可解释数据挖掘的数据挖掘研究》"
+    },
+    {
+      "source": "paper_p_lina_2",
+      "relation": "论文主题",
+      "target": "field_dm",
+      "evidence": "论文《面向可解释数据挖掘的数据挖掘研究》的主题属于数据挖掘"
+    },
+    {
+      "source": "paper_p_lina_2",
+      "relation": "发表于",
+      "target": "venue_data",
+      "evidence": "论文《面向可解释数据挖掘的数据挖掘研究》发表于数据挖掘进展会议"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "发表论文",
+      "target": "paper_p_wangqiang_1",
+      "evidence": "王强发表了论文《基于细粒度视觉识别的计算机视觉方法》"
+    },
+    {
+      "source": "paper_p_wangqiang_1",
+      "relation": "论文主题",
+      "target": "field_cv",
+      "evidence": "论文《基于细粒度视觉识别的计算机视觉方法》的主题属于计算机视觉"
+    },
+    {
+      "source": "paper_p_wangqiang_1",
+      "relation": "发表于",
+      "target": "venue_vision",
+      "evidence": "论文《基于细粒度视觉识别的计算机视觉方法》发表于视觉计算学报"
+    },
+    {
+      "source": "p_wangqiang",
+      "relation": "发表论文",
+      "target": "paper_p_wangqiang_2",
+      "evidence": "王强发表了论文《面向跨域目标检测的计算机视觉研究》"
+    },
+    {
+      "source": "paper_p_wangqiang_2",
+      "relation": "论文主题",
+      "target": "field_cv",
+      "evidence": "论文《面向跨域目标检测的计算机视觉研究》的主题属于计算机视觉"
+    },
+    {
+      "source": "paper_p_wangqiang_2",
+      "relation": "发表于",
+      "target": "venue_vision",
+      "evidence": "论文《面向跨域目标检测的计算机视觉研究》发表于视觉计算学报"
+    },
+    {
+      "source": "p_liuyang",
+      "relation": "发表论文",
+      "target": "paper_p_liuyang_1",
+      "evidence": "刘洋发表了论文《基于入侵检测与响应的网络安全方法》"
+    },
+    {
+      "source": "paper_p_liuyang_1",
+      "relation": "论文主题",
+      "target": "field_sec",
+      "evidence": "论文《基于入侵检测与响应的网络安全方法》的主题属于网络安全"
+    },
+    {
+      "source": "paper_p_liuyang_1",
+      "relation": "发表于",
+      "target": "venue_sec",
+      "evidence": "论文《基于入侵检测与响应的网络安全方法》发表于网络安全实践研讨会"
+    },
+    {
+      "source": "p_liuyang",
+      "relation": "发表论文",
+      "target": "paper_p_liuyang_2",
+      "evidence": "刘洋发表了论文《面向软件供应链安全的网络安全研究》"
+    },
+    {
+      "source": "paper_p_liuyang_2",
+      "relation": "论文主题",
+      "target": "field_sec",
+      "evidence": "论文《面向软件供应链安全的网络安全研究》的主题属于网络安全"
+    },
+    {
+      "source": "paper_p_liuyang_2",
+      "relation": "发表于",
+      "target": "venue_sec",
+      "evidence": "论文《面向软件供应链安全的网络安全研究》发表于网络安全实践研讨会"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "发表论文",
+      "target": "paper_p_chenjing_1",
+      "evidence": "陈静发表了论文《基于低资源神经机器翻译的自然语言处理方法》"
+    },
+    {
+      "source": "paper_p_chenjing_1",
+      "relation": "论文主题",
+      "target": "field_nlp",
+      "evidence": "论文《基于低资源神经机器翻译的自然语言处理方法》的主题属于自然语言处理"
+    },
+    {
+      "source": "paper_p_chenjing_1",
+      "relation": "发表于",
+      "target": "venue_nlp",
+      "evidence": "论文《基于低资源神经机器翻译的自然语言处理方法》发表于语言处理前沿会议"
+    },
+    {
+      "source": "p_chenjing",
+      "relation": "发表论文",
+      "target": "paper_p_chenjing_2",
+      "evidence": "陈静发表了论文《面向语义角色标注的自然语言处理研究》"
+    },
+    {
+      "source": "paper_p_chenjing_2",
+      "relation": "论文主题",
+      "target": "field_nlp",
+      "evidence": "论文《面向语义角色标注的自然语言处理研究》的主题属于自然语言处理"
+    },
+    {
+      "source": "paper_p_chenjing_2",
+      "relation": "发表于",
+      "target": "venue_nlp",
+      "evidence": "论文《面向语义角色标注的自然语言处理研究》发表于语言处理前沿会议"
+    },
+    {
+      "source": "p_zhaolei",
+      "relation": "发表论文",
+      "target": "paper_p_zhaolei_1",
+      "evidence": "赵磊发表了论文《基于知识图谱问答的知识图谱方法》"
+    },
+    {
+      "source": "paper_p_zhaolei_1",
+      "relation": "论文主题",
+      "target": "field_kg",
+      "evidence": "论文《基于知识图谱问答的知识图谱方法》的主题属于知识图谱"
+    },
+    {
+      "source": "paper_p_zhaolei_1",
+      "relation": "发表于",
+      "target": "venue_ai",
+      "evidence": "论文《基于知识图谱问答的知识图谱方法》发表于中国人工智能大会"
+    },
+    {
+      "source": "p_zhaolei",
+      "relation": "发表论文",
+      "target": "paper_p_zhaolei_2",
+      "evidence": "赵磊发表了论文《面向实体关系抽取的知识图谱研究》"
+    },
+    {
+      "source": "paper_p_zhaolei_2",
+      "relation": "论文主题",
+      "target": "field_kg",
+      "evidence": "论文《面向实体关系抽取的知识图谱研究》的主题属于知识图谱"
+    },
+    {
+      "source": "paper_p_zhaolei_2",
+      "relation": "发表于",
+      "target": "venue_ai",
+      "evidence": "论文《面向实体关系抽取的知识图谱研究》发表于中国人工智能大会"
+    },
+    {
+      "source": "p_sunyue",
+      "relation": "发表论文",
+      "target": "paper_p_sunyue_1",
+      "evidence": "孙悦发表了论文《基于推荐系统去偏的数据挖掘方法》"
+    },
+    {
+      "source": "paper_p_sunyue_1",
+      "relation": "论文主题",
+      "target": "field_dm",
+      "evidence": "论文《基于推荐系统去偏的数据挖掘方法》的主题属于数据挖掘"
+    },
+    {
+      "source": "paper_p_sunyue_1",
+      "relation": "发表于",
+      "target": "venue_dm",
+      "evidence": "论文《基于推荐系统去偏的数据挖掘方法》发表于数据智能论坛"
+    },
+    {
+      "source": "p_sunyue",
+      "relation": "发表论文",
+      "target": "paper_p_sunyue_2",
+      "evidence": "孙悦发表了论文《面向图数据挖掘的数据挖掘研究》"
+    },
+    {
+      "source": "paper_p_sunyue_2",
+      "relation": "论文主题",
+      "target": "field_dm",
+      "evidence": "论文《面向图数据挖掘的数据挖掘研究》的主题属于数据挖掘"
+    },
+    {
+      "source": "paper_p_sunyue_2",
+      "relation": "发表于",
+      "target": "venue_data",
+      "evidence": "论文《面向图数据挖掘的数据挖掘研究》发表于数据挖掘进展会议"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "发表论文",
+      "target": "paper_p_zhouhang_1",
+      "evidence": "周航发表了论文《基于小样本元学习的机器学习方法》"
+    },
+    {
+      "source": "paper_p_zhouhang_1",
+      "relation": "论文主题",
+      "target": "field_ml",
+      "evidence": "论文《基于小样本元学习的机器学习方法》的主题属于机器学习"
+    },
+    {
+      "source": "paper_p_zhouhang_1",
+      "relation": "发表于",
+      "target": "venue_ml",
+      "evidence": "论文《基于小样本元学习的机器学习方法》发表于机器学习前沿论坛"
+    },
+    {
+      "source": "p_zhouhang",
+      "relation": "发表论文",
+      "target": "paper_p_zhouhang_2",
+      "evidence": "周航发表了论文《面向联邦机器学习的机器学习研究》"
+    },
+    {
+      "source": "paper_p_zhouhang_2",
+      "relation": "论文主题",
+      "target": "field_ml",
+      "evidence": "论文《面向联邦机器学习的机器学习研究》的主题属于机器学习"
+    },
+    {
+      "source": "paper_p_zhouhang_2",
+      "relation": "发表于",
+      "target": "venue_ml",
+      "evidence": "论文《面向联邦机器学习的机器学习研究》发表于机器学习前沿论坛"
+    },
+    {
+      "source": "p_wuting",
+      "relation": "发表论文",
+      "target": "paper_p_wuting_1",
+      "evidence": "吴婷发表了论文《基于视频动作识别的计算机视觉方法》"
+    },
+    {
+      "source": "paper_p_wuting_1",
+      "relation": "论文主题",
+      "target": "field_cv",
+      "evidence": "论文《基于视频动作识别的计算机视觉方法》的主题属于计算机视觉"
+    },
+    {
+      "source": "paper_p_wuting_1",
+      "relation": "发表于",
+      "target": "venue_vision",
+      "evidence": "论文《基于视频动作识别的计算机视觉方法》发表于视觉计算学报"
+    },
+    {
+      "source": "p_wuting",
+      "relation": "发表论文",
+      "target": "paper_p_wuting_2",
+      "evidence": "吴婷发表了论文《面向多模态视觉理解的计算机视觉研究》"
+    },
+    {
+      "source": "paper_p_wuting_2",
+      "relation": "论文主题",
+      "target": "field_cv",
+      "evidence": "论文《面向多模态视觉理解的计算机视觉研究》的主题属于计算机视觉"
+    },
+    {
+      "source": "paper_p_wuting_2",
+      "relation": "发表于",
+      "target": "venue_vision",
+      "evidence": "论文《面向多模态视觉理解的计算机视觉研究》发表于视觉计算学报"
+    },
+    {
+      "source": "p_zhengkai",
+      "relation": "发表论文",
+      "target": "paper_p_zhengkai_1",
+      "evidence": "郑凯发表了论文《基于软件缺陷预测的软件工程方法》"
+    },
+    {
+      "source": "paper_p_zhengkai_1",
+      "relation": "论文主题",
+      "target": "field_se",
+      "evidence": "论文《基于软件缺陷预测的软件工程方法》的主题属于软件工程"
+    },
+    {
+      "source": "paper_p_zhengkai_1",
+      "relation": "发表于",
+      "target": "venue_se",
+      "evidence": "论文《基于软件缺陷预测的软件工程方法》发表于软件工程案例大会"
+    },
+    {
+      "source": "p_zhengkai",
+      "relation": "发表论文",
+      "target": "paper_p_zhengkai_2",
+      "evidence": "郑凯发表了论文《面向程序自动修复的软件工程研究》"
+    },
+    {
+      "source": "paper_p_zhengkai_2",
+      "relation": "论文主题",
+      "target": "field_se",
+      "evidence": "论文《面向程序自动修复的软件工程研究》的主题属于软件工程"
+    },
+    {
+      "source": "paper_p_zhengkai_2",
+      "relation": "发表于",
+      "target": "venue_se",
+      "evidence": "论文《面向程序自动修复的软件工程研究》发表于软件工程案例大会"
+    },
+    {
+      "source": "p_fengxue",
+      "relation": "发表论文",
+      "target": "paper_p_fengxue_1",
+      "evidence": "冯雪发表了论文《基于加密流量分析的网络安全方法》"
+    },
+    {
+      "source": "paper_p_fengxue_1",
+      "relation": "论文主题",
+      "target": "field_sec",
+      "evidence": "论文《基于加密流量分析的网络安全方法》的主题属于网络安全"
+    },
+    {
+      "source": "paper_p_fengxue_1",
+      "relation": "发表于",
+      "target": "venue_sec",
+      "evidence": "论文《基于加密流量分析的网络安全方法》发表于网络安全实践研讨会"
+    },
+    {
+      "source": "p_fengxue",
+      "relation": "发表论文",
+      "target": "paper_p_fengxue_2",
+      "evidence": "冯雪发表了论文《面向隐私保护计算的网络安全研究》"
+    },
+    {
+      "source": "paper_p_fengxue_2",
+      "relation": "论文主题",
+      "target": "field_sec",
+      "evidence": "论文《面向隐私保护计算的网络安全研究》的主题属于网络安全"
+    },
+    {
+      "source": "paper_p_fengxue_2",
+      "relation": "发表于",
+      "target": "venue_sec",
+      "evidence": "论文《面向隐私保护计算的网络安全研究》发表于网络安全实践研讨会"
+    },
+    {
+      "source": "p_hejun",
+      "relation": "发表论文",
+      "target": "paper_p_hejun_1",
+      "evidence": "何俊发表了论文《基于对话语义理解的自然语言处理方法》"
+    },
+    {
+      "source": "paper_p_hejun_1",
+      "relation": "论文主题",
+      "target": "field_nlp",
+      "evidence": "论文《基于对话语义理解的自然语言处理方法》的主题属于自然语言处理"
+    },
+    {
+      "source": "paper_p_hejun_1",
+      "relation": "发表于",
+      "target": "venue_nlp",
+      "evidence": "论文《基于对话语义理解的自然语言处理方法》发表于语言处理前沿会议"
+    },
+    {
+      "source": "p_hejun",
+      "relation": "发表论文",
+      "target": "paper_p_hejun_2",
+      "evidence": "何俊发表了论文《面向多语言信息抽取的自然语言处理研究》"
+    },
+    {
+      "source": "paper_p_hejun_2",
+      "relation": "论文主题",
+      "target": "field_nlp",
+      "evidence": "论文《面向多语言信息抽取的自然语言处理研究》的主题属于自然语言处理"
+    },
+    {
+      "source": "paper_p_hejun_2",
+      "relation": "发表于",
+      "target": "venue_nlp",
+      "evidence": "论文《面向多语言信息抽取的自然语言处理研究》发表于语言处理前沿会议"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "ga_weights": [
+    0.394791297281392,
+    0.25406908082387575,
+    0.16426776522533243,
+    0.18106173809532672,
+    0.005810118574073208
+  ],
+  "ga_history": [
+    {
+      "generation": 1,
+      "best_fitness": 1.247371,
+      "mean_fitness": 1.148656
+    },
+    {
+      "generation": 2,
+      "best_fitness": 1.247561,
+      "mean_fitness": 1.233283
+    },
+    {
+      "generation": 3,
+      "best_fitness": 1.247597,
+      "mean_fitness": 1.239363
+    },
+    {
+      "generation": 4,
+      "best_fitness": 1.247597,
+      "mean_fitness": 1.24611
+    },
+    {
+      "generation": 5,
+      "best_fitness": 1.24762,
+      "mean_fitness": 1.24619
+    },
+    {
+      "generation": 6,
+      "best_fitness": 1.247636,
+      "mean_fitness": 1.242192
+    },
+    {
+      "generation": 7,
+      "best_fitness": 1.247636,
+      "mean_fitness": 1.24752
+    },
+    {
+      "generation": 8,
+      "best_fitness": 1.247636,
+      "mean_fitness": 1.247567
+    },
+    {
+      "generation": 9,
+      "best_fitness": 1.247639,
+      "mean_fitness": 1.23825
+    },
+    {
+      "generation": 10,
+      "best_fitness": 1.247643,
+      "mean_fitness": 1.244916
+    },
+    {
+      "generation": 11,
+      "best_fitness": 1.247643,
+      "mean_fitness": 1.240863
+    },
+    {
+      "generation": 12,
+      "best_fitness": 1.247662,
+      "mean_fitness": 1.242191
+    },
+    {
+      "generation": 13,
+      "best_fitness": 1.247662,
+      "mean_fitness": 1.236938
+    },
+    {
+      "generation": 14,
+      "best_fitness": 1.247669,
+      "mean_fitness": 1.243576
+    },
+    {
+      "generation": 15,
+      "best_fitness": 1.247669,
+      "mean_fitness": 1.244996
+    },
+    {
+      "generation": 16,
+      "best_fitness": 1.247671,
+      "mean_fitness": 1.246234
+    },
+    {
+      "generation": 17,
+      "best_fitness": 1.247671,
+      "mean_fitness": 1.244924
+    },
+    {
+      "generation": 18,
+      "best_fitness": 1.247671,
+      "mean_fitness": 1.243593
+    }
+  ],
+  "calibration": {
+    "a": 0.4236178227310032,
+    "b": -0.08567544060409096,
+    "threshold": 0.5,
+    "mean": 0.5784911291707541,
+    "std": 0.18443765523940134,
+    "report": {
+      "a": 0.4236178227310032,
+      "b": -0.08567544060409096,
+      "threshold": 0.5,
+      "dev_size": 296,
+      "min_precision": 0.9,
+      "dev_coverage": 0.96,
+      "dev_precision": 1.0
+    }
+  },
+  "dev_candidates": 296
+}

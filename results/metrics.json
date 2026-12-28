@@ -1,0 +1,1106 @@
+{
+  "split": "test",
+  "n_items": 128,
+  "mode_labels": {
+    "greedy": "贪心搜索",
+    "beam": "集束搜索",
+    "astar": "加权 A*",
+    "mcts": "蒙特卡洛树搜索",
+    "ensemble": "A*/MCTS/Beam 集成",
+    "ensemble_ga": "集成 + 遗传算法权重",
+    "hybrid_nogate": "完整重排 + 校准（无门控）",
+    "hybrid": "完整混合推理（含风险门控）"
+  },
+  "metrics": {
+    "greedy": {
+      "n_total": 128,
+      "n_answerable": 96,
+      "n_unanswerable": 32,
+      "hit1": 0.7708,
+      "mrr": 0.7708,
+      "answer_rate": 0.9583,
+      "unanswerable_rejection_rate": 0.6562,
+      "answered_n": 103,
+      "precision_answered": 0.7184,
+      "hallucination_rate": 0.2816,
+      "selective_accuracy": 0.7422,
+      "avg_latency_ms": 0.3798
+    },
+    "beam": {
+      "n_total": 128,
+      "n_answerable": 96,
+      "n_unanswerable": 32,
+      "hit1": 0.9167,
+      "mrr": 0.9167,
+      "answer_rate": 1.0,
+      "unanswerable_rejection_rate": 0.6562,
+      "answered_n": 107,
+      "precision_answered": 0.8224,
+      "hallucination_rate": 0.1776,
+      "selective_accuracy": 0.8516,
+      "avg_latency_ms": 3.0083
+    },
+    "astar": {
+      "n_total": 128,
+      "n_answerable": 96,
+      "n_unanswerable": 32,
+      "hit1": 0.9167,
+      "mrr": 0.9167,
+      "answer_rate": 1.0,
+      "unanswerable_rejection_rate": 0.6562,
+      "answered_n": 107,
+      "precision_answered": 0.8224,
+      "hallucination_rate": 0.1776,
+      "selective_accuracy": 0.8516,
+      "avg_latency_ms": 1.4816
+    },
+    "mcts": {
+      "n_total": 128,
+      "n_answerable": 96,
+      "n_unanswerable": 32,
+      "hit1": 0.9167,
+      "mrr": 0.9167,
+      "answer_rate": 1.0,
+      "unanswerable_rejection_rate": 0.6562,
+      "answered_n": 107,
+      "precision_answered": 0.8224,
+      "hallucination_rate": 0.1776,
+      "selective_accuracy": 0.8516,
+      "avg_latency_ms": 9.8884
+    },
+    "ensemble": {
+      "n_total": 128,
+      "n_answerable": 96,
+      "n_unanswerable": 32,
+      "hit1": 0.9167,
+      "mrr": 0.9583,
+      "answer_rate": 1.0,
+      "unanswerable_rejection_rate": 0.6562,
+      "answered_n": 107,
+      "precision_answered": 0.8224,
+      "hallucination_rate": 0.1776,
+      "selective_accuracy": 0.8516,
+      "avg_latency_ms": 15.7379
+    },
+    "ensemble_ga": {
+      "n_total": 128,
+      "n_answerable": 96,
+      "n_unanswerable": 32,
+      "hit1": 1.0,
+      "mrr": 1.0,
+      "answer_rate": 1.0,
+      "unanswerable_rejection_rate": 0.6562,
+      "answered_n": 107,
+      "precision_answered": 0.8972,
+      "hallucination_rate": 0.1028,
+      "selective_accuracy": 0.9141,
+      "avg_latency_ms": 1.5739
+    },
+    "hybrid_nogate": {
+      "n_total": 128,
+      "n_answerable": 96,
+      "n_unanswerable": 32,
+      "hit1": 1.0,
+      "mrr": 1.0,
+      "answer_rate": 1.0,
+      "unanswerable_rejection_rate": 0.6562,
+      "answered_n": 107,
+      "precision_answered": 0.8972,
+      "hallucination_rate": 0.1028,
+      "selective_accuracy": 0.9141,
+      "avg_latency_ms": 1.6545
+    },
+    "hybrid": {
+      "n_total": 128,
+      "n_answerable": 96,
+      "n_unanswerable": 32,
+      "hit1": 1.0,
+      "mrr": 1.0,
+      "answer_rate": 1.0,
+      "unanswerable_rejection_rate": 1.0,
+      "answered_n": 96,
+      "precision_answered": 1.0,
+      "hallucination_rate": 0.0,
+      "selective_accuracy": 1.0,
+      "avg_latency_ms": 1.6539
+    }
+  },
+  "pattern_breakdown": {
+    "greedy": {
+      "A": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "B": {
+        "n": 7,
+        "hit1": 0.5714,
+        "selective_accuracy": 0.5714
+      },
+      "C": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "D": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "E": {
+        "n": 6,
+        "hit1": 0.3333,
+        "selective_accuracy": 0.3333
+      },
+      "F": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "G": {
+        "n": 5,
+        "hit1": 0.8,
+        "selective_accuracy": 0.8
+      },
+      "H": {
+        "n": 5,
+        "hit1": 0.4,
+        "selective_accuracy": 0.4
+      },
+      "I": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J2": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "K": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "L": {
+        "n": 6,
+        "hit1": 0.5,
+        "selective_accuracy": 0.5
+      },
+      "M": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "N": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "O": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "P": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "Q": {
+        "n": 5,
+        "hit1": 0.2,
+        "selective_accuracy": 0.2
+      },
+      "U_hard_missing_author_edge": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_hard_reward_city": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_missing_entity": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_award": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_field": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_type_mismatch": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      }
+    },
+    "beam": {
+      "A": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "B": {
+        "n": 7,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "C": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "D": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "E": {
+        "n": 6,
+        "hit1": 0.3333,
+        "selective_accuracy": 0.3333
+      },
+      "F": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "G": {
+        "n": 5,
+        "hit1": 0.8,
+        "selective_accuracy": 0.8
+      },
+      "H": {
+        "n": 5,
+        "hit1": 0.4,
+        "selective_accuracy": 0.4
+      },
+      "I": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J2": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "K": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "L": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "M": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "N": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "O": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "P": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "Q": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "U_hard_missing_author_edge": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_hard_reward_city": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_missing_entity": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_award": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_field": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_type_mismatch": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      }
+    },
+    "astar": {
+      "A": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "B": {
+        "n": 7,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "C": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "D": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "E": {
+        "n": 6,
+        "hit1": 0.3333,
+        "selective_accuracy": 0.3333
+      },
+      "F": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "G": {
+        "n": 5,
+        "hit1": 0.8,
+        "selective_accuracy": 0.8
+      },
+      "H": {
+        "n": 5,
+        "hit1": 0.4,
+        "selective_accuracy": 0.4
+      },
+      "I": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J2": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "K": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "L": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "M": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "N": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "O": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "P": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "Q": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "U_hard_missing_author_edge": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_hard_reward_city": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_missing_entity": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_award": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_field": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_type_mismatch": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      }
+    },
+    "mcts": {
+      "A": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "B": {
+        "n": 7,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "C": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "D": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "E": {
+        "n": 6,
+        "hit1": 0.3333,
+        "selective_accuracy": 0.3333
+      },
+      "F": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "G": {
+        "n": 5,
+        "hit1": 0.8,
+        "selective_accuracy": 0.8
+      },
+      "H": {
+        "n": 5,
+        "hit1": 0.4,
+        "selective_accuracy": 0.4
+      },
+      "I": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J2": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "K": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "L": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "M": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "N": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "O": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "P": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "Q": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "U_hard_missing_author_edge": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_hard_reward_city": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_missing_entity": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_award": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_field": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_type_mismatch": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      }
+    },
+    "ensemble": {
+      "A": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "B": {
+        "n": 7,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "C": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "D": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "E": {
+        "n": 6,
+        "hit1": 0.3333,
+        "selective_accuracy": 0.3333
+      },
+      "F": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "G": {
+        "n": 5,
+        "hit1": 0.8,
+        "selective_accuracy": 0.8
+      },
+      "H": {
+        "n": 5,
+        "hit1": 0.4,
+        "selective_accuracy": 0.4
+      },
+      "I": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J2": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "K": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "L": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "M": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "N": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "O": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "P": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "Q": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "U_hard_missing_author_edge": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_hard_reward_city": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_missing_entity": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_award": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_field": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_type_mismatch": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      }
+    },
+    "ensemble_ga": {
+      "A": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "B": {
+        "n": 7,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "C": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "D": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "E": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "F": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "G": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "H": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "I": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J2": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "K": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "L": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "M": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "N": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "O": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "P": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "Q": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "U_hard_missing_author_edge": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_hard_reward_city": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_missing_entity": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_award": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_field": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_type_mismatch": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      }
+    },
+    "hybrid_nogate": {
+      "A": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "B": {
+        "n": 7,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "C": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "D": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "E": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "F": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "G": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "H": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "I": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J2": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "K": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "L": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "M": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "N": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "O": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "P": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "Q": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "U_hard_missing_author_edge": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_hard_reward_city": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 0.0
+      },
+      "U_missing_entity": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_award": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_field": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_type_mismatch": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      }
+    },
+    "hybrid": {
+      "A": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "B": {
+        "n": 7,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "C": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "D": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "E": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "F": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "G": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "H": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "I": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "J2": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "K": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "L": {
+        "n": 6,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "M": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "N": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "O": {
+        "n": 4,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "P": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "Q": {
+        "n": 5,
+        "hit1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "U_hard_missing_author_edge": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_hard_reward_city": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_missing_entity": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_award": {
+        "n": 5,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_no_path_field": {
+        "n": 6,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      },
+      "U_type_mismatch": {
+        "n": 4,
+        "hit1": 0.0,
+        "selective_accuracy": 1.0
+      }
+    }
+  }
+}

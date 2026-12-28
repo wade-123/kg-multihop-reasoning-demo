@@ -1,0 +1,3980 @@
+{
+  "meta": {
+    "name": "KG-MultiHop-Mini v1",
+    "synthetic": true,
+    "max_hops": 3,
+    "seed": 20261228,
+    "dev_size": 28,
+    "test_size": 128,
+    "note": "Tiny synthetic benchmark for course prototype; not a substitute for public KGQA benchmarks."
+  },
+  "items": [
+    {
+      "id": "ans_001_J",
+      "query": "论文《基于入侵检测与响应的网络安全方法》发表于哪个会议或期刊？",
+      "pattern": "J",
+      "anchor_id": "paper_p_liuyang_1",
+      "anchor_name": "基于入侵检测与响应的网络安全方法",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_sec"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_liuyang_1",
+          "venue_sec"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_002_I",
+      "query": "论文《基于知识图谱多跳推理的知识图谱方法》的主题是什么？",
+      "pattern": "I",
+      "anchor_id": "paper_p_zhangwei_1",
+      "anchor_name": "基于知识图谱多跳推理的知识图谱方法",
+      "target_type": "field",
+      "gold_relations": [
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_kg"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_zhangwei_1",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_003_F",
+      "query": "与王强合作过的学者研究什么领域？",
+      "pattern": "F",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "field",
+      "gold_relations": [
+        "合作关系",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_cv",
+        "field_dm",
+        "field_kg",
+        "field_se"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "p_lina",
+          "field_dm"
+        ],
+        [
+          "p_wangqiang",
+          "p_wuting",
+          "field_cv"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhengkai",
+          "field_se"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhangwei",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_004_C",
+      "query": "张伟发表的论文发表于哪个会议或期刊？",
+      "pattern": "C",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表论文",
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_ai"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "paper_p_zhangwei_1",
+          "venue_ai"
+        ],
+        [
+          "p_zhangwei",
+          "paper_p_zhangwei_2",
+          "venue_ai"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_005_J2",
+      "query": "论文《基于入侵检测与响应的网络安全方法》发表于的会议主办方是哪个机构？",
+      "pattern": "J2",
+      "anchor_id": "paper_p_liuyang_1",
+      "anchor_name": "基于入侵检测与响应的网络安全方法",
+      "target_type": "institution",
+      "gold_relations": [
+        "发表于",
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_pc"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_liuyang_1",
+          "venue_sec",
+          "inst_pc"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_006_M",
+      "query": "与王强合作过的学者发表了哪篇论文？",
+      "pattern": "M",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "paper",
+      "gold_relations": [
+        "合作关系",
+        "发表论文"
+      ],
+      "gold_answers": [
+        "paper_p_lina_1",
+        "paper_p_lina_2",
+        "paper_p_wuting_1",
+        "paper_p_wuting_2",
+        "paper_p_zhangwei_1",
+        "paper_p_zhangwei_2",
+        "paper_p_zhengkai_1",
+        "paper_p_zhengkai_2"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "p_lina",
+          "paper_p_lina_1"
+        ],
+        [
+          "p_wangqiang",
+          "p_lina",
+          "paper_p_lina_2"
+        ],
+        [
+          "p_wangqiang",
+          "p_wuting",
+          "paper_p_wuting_1"
+        ],
+        [
+          "p_wangqiang",
+          "p_wuting",
+          "paper_p_wuting_2"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhengkai",
+          "paper_p_zhengkai_1"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhengkai",
+          "paper_p_zhengkai_2"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhangwei",
+          "paper_p_zhangwei_1"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhangwei",
+          "paper_p_zhangwei_2"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_007_D",
+      "query": "王强发表的论文主要研究什么主题？",
+      "pattern": "D",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "field",
+      "gold_relations": [
+        "发表论文",
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_cv"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "paper_p_wangqiang_1",
+          "field_cv"
+        ],
+        [
+          "p_wangqiang",
+          "paper_p_wangqiang_2",
+          "field_cv"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_008_O",
+      "query": "赵磊研究什么领域？",
+      "pattern": "O",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "field",
+      "gold_relations": [
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_kg"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_009_H",
+      "query": "赵磊的导师获得了什么奖项？",
+      "pattern": "H",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "award",
+      "gold_relations": [
+        "导师",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ny"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "award_ny"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_010_K",
+      "query": "数据智能论坛的主办机构位于哪个城市？",
+      "pattern": "K",
+      "anchor_id": "venue_dm",
+      "anchor_name": "数据智能论坛",
+      "target_type": "city",
+      "gold_relations": [
+        "主办方",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_gz"
+      ],
+      "gold_paths": [
+        [
+          "venue_dm",
+          "inst_ln",
+          "city_gz"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_011_O",
+      "query": "王强研究什么领域？",
+      "pattern": "O",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "field",
+      "gold_relations": [
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_cv"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "field_cv"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_012_A",
+      "query": "陈静就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "A",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "city",
+      "gold_relations": [
+        "就职于",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_gz"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "inst_ln",
+          "city_gz"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_013_G",
+      "query": "与陈静合作过的学者就职于哪个机构？",
+      "pattern": "G",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "institution",
+      "gold_relations": [
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_zn",
+        "inst_zs"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "inst_zn"
+        ],
+        [
+          "p_chenjing",
+          "p_hejun",
+          "inst_zs"
+        ],
+        [
+          "p_chenjing",
+          "p_zhouhang",
+          "inst_ln"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_014_E",
+      "query": "与孙悦合作过的学者获得了什么奖项？",
+      "pattern": "E",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "award",
+      "gold_relations": [
+        "合作关系",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ny",
+        "award_yc"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "p_lina",
+          "award_yc"
+        ],
+        [
+          "p_sunyue",
+          "p_wuting",
+          "award_ny"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_015_M",
+      "query": "与陈静合作过的学者发表了哪篇论文？",
+      "pattern": "M",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "paper",
+      "gold_relations": [
+        "合作关系",
+        "发表论文"
+      ],
+      "gold_answers": [
+        "paper_p_hejun_1",
+        "paper_p_hejun_2",
+        "paper_p_zhangwei_1",
+        "paper_p_zhangwei_2",
+        "paper_p_zhouhang_1",
+        "paper_p_zhouhang_2"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "paper_p_zhangwei_1"
+        ],
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "paper_p_zhangwei_2"
+        ],
+        [
+          "p_chenjing",
+          "p_hejun",
+          "paper_p_hejun_1"
+        ],
+        [
+          "p_chenjing",
+          "p_hejun",
+          "paper_p_hejun_2"
+        ],
+        [
+          "p_chenjing",
+          "p_zhouhang",
+          "paper_p_zhouhang_1"
+        ],
+        [
+          "p_chenjing",
+          "p_zhouhang",
+          "paper_p_zhouhang_2"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_016_F",
+      "query": "与刘洋合作过的学者研究什么领域？",
+      "pattern": "F",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "field",
+      "gold_relations": [
+        "合作关系",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_dm",
+        "field_nlp",
+        "field_sec"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "p_fengxue",
+          "field_sec"
+        ],
+        [
+          "p_liuyang",
+          "p_hejun",
+          "field_nlp"
+        ],
+        [
+          "p_liuyang",
+          "p_lina",
+          "field_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_017_G",
+      "query": "与刘洋合作过的学者就职于哪个机构？",
+      "pattern": "G",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "institution",
+      "gold_relations": [
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_pc",
+        "inst_zs"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "p_fengxue",
+          "inst_pc"
+        ],
+        [
+          "p_liuyang",
+          "p_hejun",
+          "inst_zs"
+        ],
+        [
+          "p_liuyang",
+          "p_lina",
+          "inst_ln"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_018_A",
+      "query": "王强就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "A",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "city",
+      "gold_relations": [
+        "就职于",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_sz"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "inst_sz",
+          "city_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_019_N",
+      "query": "李娜获得了什么奖项？",
+      "pattern": "N",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "award",
+      "gold_relations": [
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_yc"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "award_yc"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_020_A",
+      "query": "张伟就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "A",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "city",
+      "gold_relations": [
+        "就职于",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_gz"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "inst_zn",
+          "city_gz"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_021_D",
+      "query": "孙悦发表的论文主要研究什么主题？",
+      "pattern": "D",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "field",
+      "gold_relations": [
+        "发表论文",
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_dm"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "paper_p_sunyue_1",
+          "field_dm"
+        ],
+        [
+          "p_sunyue",
+          "paper_p_sunyue_2",
+          "field_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_022_H",
+      "query": "陈静的导师获得了什么奖项？",
+      "pattern": "H",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "award",
+      "gold_relations": [
+        "导师",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ny"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "award_ny"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_023_Q",
+      "query": "郑凯的导师的合作者就职于哪个机构？",
+      "pattern": "Q",
+      "anchor_id": "p_zhengkai",
+      "anchor_name": "郑凯",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_sz",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_zhengkai",
+          "p_wangqiang",
+          "p_lina",
+          "inst_ln"
+        ],
+        [
+          "p_zhengkai",
+          "p_wangqiang",
+          "p_wuting",
+          "inst_sz"
+        ],
+        [
+          "p_zhengkai",
+          "p_wangqiang",
+          "p_zhangwei",
+          "inst_zn"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_024_P",
+      "query": "机器学习前沿论坛的主办机构是哪个？",
+      "pattern": "P",
+      "anchor_id": "venue_ml",
+      "anchor_name": "机器学习前沿论坛",
+      "target_type": "institution",
+      "gold_relations": [
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_fs"
+      ],
+      "gold_paths": [
+        [
+          "venue_ml",
+          "inst_fs"
+        ]
+      ],
+      "answerable": true,
+      "split": "dev"
+    },
+    {
+      "id": "ans_025_H",
+      "query": "孙悦的导师获得了什么奖项？",
+      "pattern": "H",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "award",
+      "gold_relations": [
+        "导师",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_yc"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "p_lina",
+          "award_yc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_026_I",
+      "query": "论文《基于入侵检测与响应的网络安全方法》的主题是什么？",
+      "pattern": "I",
+      "anchor_id": "paper_p_liuyang_1",
+      "anchor_name": "基于入侵检测与响应的网络安全方法",
+      "target_type": "field",
+      "gold_relations": [
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_sec"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_liuyang_1",
+          "field_sec"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_027_G",
+      "query": "与张伟合作过的学者就职于哪个机构？",
+      "pattern": "G",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "institution",
+      "gold_relations": [
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_sz",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "p_chenjing",
+          "inst_ln"
+        ],
+        [
+          "p_zhangwei",
+          "p_zhaolei",
+          "inst_zn"
+        ],
+        [
+          "p_zhangwei",
+          "p_lina",
+          "inst_ln"
+        ],
+        [
+          "p_zhangwei",
+          "p_wangqiang",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_028_C",
+      "query": "孙悦发表的论文发表于哪个会议或期刊？",
+      "pattern": "C",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表论文",
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_data",
+        "venue_dm"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "paper_p_sunyue_1",
+          "venue_dm"
+        ],
+        [
+          "p_sunyue",
+          "paper_p_sunyue_2",
+          "venue_data"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_029_C",
+      "query": "王强发表的论文发表于哪个会议或期刊？",
+      "pattern": "C",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表论文",
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_vision"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "paper_p_wangqiang_1",
+          "venue_vision"
+        ],
+        [
+          "p_wangqiang",
+          "paper_p_wangqiang_2",
+          "venue_vision"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_030_M",
+      "query": "与张伟合作过的学者发表了哪篇论文？",
+      "pattern": "M",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "paper",
+      "gold_relations": [
+        "合作关系",
+        "发表论文"
+      ],
+      "gold_answers": [
+        "paper_p_chenjing_1",
+        "paper_p_chenjing_2",
+        "paper_p_lina_1",
+        "paper_p_lina_2",
+        "paper_p_wangqiang_1",
+        "paper_p_wangqiang_2",
+        "paper_p_zhaolei_1",
+        "paper_p_zhaolei_2"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "p_chenjing",
+          "paper_p_chenjing_1"
+        ],
+        [
+          "p_zhangwei",
+          "p_chenjing",
+          "paper_p_chenjing_2"
+        ],
+        [
+          "p_zhangwei",
+          "p_zhaolei",
+          "paper_p_zhaolei_1"
+        ],
+        [
+          "p_zhangwei",
+          "p_zhaolei",
+          "paper_p_zhaolei_2"
+        ],
+        [
+          "p_zhangwei",
+          "p_lina",
+          "paper_p_lina_1"
+        ],
+        [
+          "p_zhangwei",
+          "p_lina",
+          "paper_p_lina_2"
+        ],
+        [
+          "p_zhangwei",
+          "p_wangqiang",
+          "paper_p_wangqiang_1"
+        ],
+        [
+          "p_zhangwei",
+          "p_wangqiang",
+          "paper_p_wangqiang_2"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_031_E",
+      "query": "与王强合作过的学者获得了什么奖项？",
+      "pattern": "E",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "award",
+      "gold_relations": [
+        "合作关系",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ny",
+        "award_yc",
+        "award_zj"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "p_lina",
+          "award_yc"
+        ],
+        [
+          "p_wangqiang",
+          "p_wuting",
+          "award_ny"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhengkai",
+          "award_zj"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhangwei",
+          "award_ny"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_032_M",
+      "query": "与刘洋合作过的学者发表了哪篇论文？",
+      "pattern": "M",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "paper",
+      "gold_relations": [
+        "合作关系",
+        "发表论文"
+      ],
+      "gold_answers": [
+        "paper_p_fengxue_1",
+        "paper_p_fengxue_2",
+        "paper_p_hejun_1",
+        "paper_p_hejun_2",
+        "paper_p_lina_1",
+        "paper_p_lina_2"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "p_fengxue",
+          "paper_p_fengxue_1"
+        ],
+        [
+          "p_liuyang",
+          "p_fengxue",
+          "paper_p_fengxue_2"
+        ],
+        [
+          "p_liuyang",
+          "p_hejun",
+          "paper_p_hejun_1"
+        ],
+        [
+          "p_liuyang",
+          "p_hejun",
+          "paper_p_hejun_2"
+        ],
+        [
+          "p_liuyang",
+          "p_lina",
+          "paper_p_lina_1"
+        ],
+        [
+          "p_liuyang",
+          "p_lina",
+          "paper_p_lina_2"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_033_K",
+      "query": "软件工程案例大会的主办机构位于哪个城市？",
+      "pattern": "K",
+      "anchor_id": "venue_se",
+      "anchor_name": "软件工程案例大会",
+      "target_type": "city",
+      "gold_relations": [
+        "主办方",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_zh"
+      ],
+      "gold_paths": [
+        [
+          "venue_se",
+          "inst_zh",
+          "city_zh"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_034_L",
+      "query": "郑凯的导师研究什么领域？",
+      "pattern": "L",
+      "anchor_id": "p_zhengkai",
+      "anchor_name": "郑凯",
+      "target_type": "field",
+      "gold_relations": [
+        "导师",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_cv"
+      ],
+      "gold_paths": [
+        [
+          "p_zhengkai",
+          "p_wangqiang",
+          "field_cv"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_035_B",
+      "query": "陈静的导师就职于哪个机构？",
+      "pattern": "B",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "inst_zn"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_036_J2",
+      "query": "论文《基于高维数据聚类的数据挖掘方法》发表于的会议主办方是哪个机构？",
+      "pattern": "J2",
+      "anchor_id": "paper_p_lina_1",
+      "anchor_name": "基于高维数据聚类的数据挖掘方法",
+      "target_type": "institution",
+      "gold_relations": [
+        "发表于",
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_ln"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_lina_1",
+          "venue_dm",
+          "inst_ln"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_037_F",
+      "query": "与李娜合作过的学者研究什么领域？",
+      "pattern": "F",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "field",
+      "gold_relations": [
+        "合作关系",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_cv",
+        "field_dm",
+        "field_kg",
+        "field_ml",
+        "field_sec"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "p_zhangwei",
+          "field_kg"
+        ],
+        [
+          "p_lina",
+          "p_sunyue",
+          "field_dm"
+        ],
+        [
+          "p_lina",
+          "p_zhouhang",
+          "field_ml"
+        ],
+        [
+          "p_lina",
+          "p_wangqiang",
+          "field_cv"
+        ],
+        [
+          "p_lina",
+          "p_liuyang",
+          "field_sec"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_038_K",
+      "query": "网络安全实践研讨会的主办机构位于哪个城市？",
+      "pattern": "K",
+      "anchor_id": "venue_sec",
+      "anchor_name": "网络安全实践研讨会",
+      "target_type": "city",
+      "gold_relations": [
+        "主办方",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_sz"
+      ],
+      "gold_paths": [
+        [
+          "venue_sec",
+          "inst_pc",
+          "city_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_039_J2",
+      "query": "论文《基于知识图谱多跳推理的知识图谱方法》发表于的会议主办方是哪个机构？",
+      "pattern": "J2",
+      "anchor_id": "paper_p_zhangwei_1",
+      "anchor_name": "基于知识图谱多跳推理的知识图谱方法",
+      "target_type": "institution",
+      "gold_relations": [
+        "发表于",
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_zhangwei_1",
+          "venue_ai",
+          "inst_zn"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_040_F",
+      "query": "与赵磊合作过的学者研究什么领域？",
+      "pattern": "F",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "field",
+      "gold_relations": [
+        "合作关系",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_kg",
+        "field_ml"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "field_kg"
+        ],
+        [
+          "p_zhaolei",
+          "p_zhouhang",
+          "field_ml"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_041_H",
+      "query": "郑凯的导师获得了什么奖项？",
+      "pattern": "H",
+      "anchor_id": "p_zhengkai",
+      "anchor_name": "郑凯",
+      "target_type": "award",
+      "gold_relations": [
+        "导师",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_sc"
+      ],
+      "gold_paths": [
+        [
+          "p_zhengkai",
+          "p_wangqiang",
+          "award_sc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_042_J",
+      "query": "论文《面向可解释数据挖掘的数据挖掘研究》发表于哪个会议或期刊？",
+      "pattern": "J",
+      "anchor_id": "paper_p_lina_2",
+      "anchor_name": "面向可解释数据挖掘的数据挖掘研究",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_data"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_lina_2",
+          "venue_data"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_043_I",
+      "query": "论文《面向时序知识图谱补全的知识图谱研究》的主题是什么？",
+      "pattern": "I",
+      "anchor_id": "paper_p_zhangwei_2",
+      "anchor_name": "面向时序知识图谱补全的知识图谱研究",
+      "target_type": "field",
+      "gold_relations": [
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_kg"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_zhangwei_2",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_044_B",
+      "query": "周航的导师就职于哪个机构？",
+      "pattern": "B",
+      "anchor_id": "p_zhouhang",
+      "anchor_name": "周航",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln"
+      ],
+      "gold_paths": [
+        [
+          "p_zhouhang",
+          "p_lina",
+          "inst_ln"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_045_G",
+      "query": "与李娜合作过的学者就职于哪个机构？",
+      "pattern": "G",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "institution",
+      "gold_relations": [
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_dg",
+        "inst_ln",
+        "inst_pc",
+        "inst_sz",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "p_zhangwei",
+          "inst_zn"
+        ],
+        [
+          "p_lina",
+          "p_sunyue",
+          "inst_dg"
+        ],
+        [
+          "p_lina",
+          "p_zhouhang",
+          "inst_ln"
+        ],
+        [
+          "p_lina",
+          "p_wangqiang",
+          "inst_sz"
+        ],
+        [
+          "p_lina",
+          "p_liuyang",
+          "inst_pc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_046_F",
+      "query": "与孙悦合作过的学者研究什么领域？",
+      "pattern": "F",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "field",
+      "gold_relations": [
+        "合作关系",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_cv",
+        "field_dm"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "p_lina",
+          "field_dm"
+        ],
+        [
+          "p_sunyue",
+          "p_wuting",
+          "field_cv"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_047_E",
+      "query": "与刘洋合作过的学者获得了什么奖项？",
+      "pattern": "E",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "award",
+      "gold_relations": [
+        "合作关系",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_gd",
+        "award_sc",
+        "award_yc"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "p_fengxue",
+          "award_gd"
+        ],
+        [
+          "p_liuyang",
+          "p_hejun",
+          "award_sc"
+        ],
+        [
+          "p_liuyang",
+          "p_lina",
+          "award_yc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_048_O",
+      "query": "张伟研究什么领域？",
+      "pattern": "O",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "field",
+      "gold_relations": [
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_kg"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_049_B",
+      "query": "吴婷的导师就职于哪个机构？",
+      "pattern": "B",
+      "anchor_id": "p_wuting",
+      "anchor_name": "吴婷",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_sz"
+      ],
+      "gold_paths": [
+        [
+          "p_wuting",
+          "p_wangqiang",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_050_F",
+      "query": "与陈静合作过的学者研究什么领域？",
+      "pattern": "F",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "field",
+      "gold_relations": [
+        "合作关系",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_kg",
+        "field_ml",
+        "field_nlp"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "field_kg"
+        ],
+        [
+          "p_chenjing",
+          "p_hejun",
+          "field_nlp"
+        ],
+        [
+          "p_chenjing",
+          "p_zhouhang",
+          "field_ml"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_051_N",
+      "query": "王强获得了什么奖项？",
+      "pattern": "N",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "award",
+      "gold_relations": [
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_sc"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "award_sc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_052_B",
+      "query": "孙悦的导师就职于哪个机构？",
+      "pattern": "B",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "p_lina",
+          "inst_ln"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_053_H",
+      "query": "冯雪的导师获得了什么奖项？",
+      "pattern": "H",
+      "anchor_id": "p_fengxue",
+      "anchor_name": "冯雪",
+      "target_type": "award",
+      "gold_relations": [
+        "导师",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_gd"
+      ],
+      "gold_paths": [
+        [
+          "p_fengxue",
+          "p_liuyang",
+          "award_gd"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_054_M",
+      "query": "与赵磊合作过的学者发表了哪篇论文？",
+      "pattern": "M",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "paper",
+      "gold_relations": [
+        "合作关系",
+        "发表论文"
+      ],
+      "gold_answers": [
+        "paper_p_zhangwei_1",
+        "paper_p_zhangwei_2",
+        "paper_p_zhouhang_1",
+        "paper_p_zhouhang_2"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "paper_p_zhangwei_1"
+        ],
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "paper_p_zhangwei_2"
+        ],
+        [
+          "p_zhaolei",
+          "p_zhouhang",
+          "paper_p_zhouhang_1"
+        ],
+        [
+          "p_zhaolei",
+          "p_zhouhang",
+          "paper_p_zhouhang_2"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_055_Q",
+      "query": "吴婷的导师的合作者就职于哪个机构？",
+      "pattern": "Q",
+      "anchor_id": "p_wuting",
+      "anchor_name": "吴婷",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_zh",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_wuting",
+          "p_wangqiang",
+          "p_lina",
+          "inst_ln"
+        ],
+        [
+          "p_wuting",
+          "p_wangqiang",
+          "p_zhengkai",
+          "inst_zh"
+        ],
+        [
+          "p_wuting",
+          "p_wangqiang",
+          "p_zhangwei",
+          "inst_zn"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_056_J",
+      "query": "论文《面向跨域目标检测的计算机视觉研究》发表于哪个会议或期刊？",
+      "pattern": "J",
+      "anchor_id": "paper_p_wangqiang_2",
+      "anchor_name": "面向跨域目标检测的计算机视觉研究",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_vision"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_wangqiang_2",
+          "venue_vision"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_057_I",
+      "query": "论文《基于高维数据聚类的数据挖掘方法》的主题是什么？",
+      "pattern": "I",
+      "anchor_id": "paper_p_lina_1",
+      "anchor_name": "基于高维数据聚类的数据挖掘方法",
+      "target_type": "field",
+      "gold_relations": [
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_dm"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_lina_1",
+          "field_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_058_N",
+      "query": "张伟获得了什么奖项？",
+      "pattern": "N",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "award",
+      "gold_relations": [
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ny"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "award_ny"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_059_C",
+      "query": "陈静发表的论文发表于哪个会议或期刊？",
+      "pattern": "C",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表论文",
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_nlp"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "paper_p_chenjing_1",
+          "venue_nlp"
+        ],
+        [
+          "p_chenjing",
+          "paper_p_chenjing_2",
+          "venue_nlp"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_060_J",
+      "query": "论文《基于高维数据聚类的数据挖掘方法》发表于哪个会议或期刊？",
+      "pattern": "J",
+      "anchor_id": "paper_p_lina_1",
+      "anchor_name": "基于高维数据聚类的数据挖掘方法",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_dm"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_lina_1",
+          "venue_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_061_K",
+      "query": "语言处理前沿会议的主办机构位于哪个城市？",
+      "pattern": "K",
+      "anchor_id": "venue_nlp",
+      "anchor_name": "语言处理前沿会议",
+      "target_type": "city",
+      "gold_relations": [
+        "主办方",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_zs"
+      ],
+      "gold_paths": [
+        [
+          "venue_nlp",
+          "inst_zs",
+          "city_zs"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_062_B",
+      "query": "冯雪的导师就职于哪个机构？",
+      "pattern": "B",
+      "anchor_id": "p_fengxue",
+      "anchor_name": "冯雪",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_pc"
+      ],
+      "gold_paths": [
+        [
+          "p_fengxue",
+          "p_liuyang",
+          "inst_pc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_063_N",
+      "query": "赵磊获得了什么奖项？",
+      "pattern": "N",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "award",
+      "gold_relations": [
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_zj"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "award_zj"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_064_O",
+      "query": "李娜研究什么领域？",
+      "pattern": "O",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "field",
+      "gold_relations": [
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_dm"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "field_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_065_L",
+      "query": "吴婷的导师研究什么领域？",
+      "pattern": "L",
+      "anchor_id": "p_wuting",
+      "anchor_name": "吴婷",
+      "target_type": "field",
+      "gold_relations": [
+        "导师",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_cv"
+      ],
+      "gold_paths": [
+        [
+          "p_wuting",
+          "p_wangqiang",
+          "field_cv"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_066_C",
+      "query": "李娜发表的论文发表于哪个会议或期刊？",
+      "pattern": "C",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表论文",
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_data",
+        "venue_dm"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "paper_p_lina_1",
+          "venue_dm"
+        ],
+        [
+          "p_lina",
+          "paper_p_lina_2",
+          "venue_data"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_067_N",
+      "query": "刘洋获得了什么奖项？",
+      "pattern": "N",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "award",
+      "gold_relations": [
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_gd"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "award_gd"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_068_D",
+      "query": "刘洋发表的论文主要研究什么主题？",
+      "pattern": "D",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "field",
+      "gold_relations": [
+        "发表论文",
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_sec"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "paper_p_liuyang_1",
+          "field_sec"
+        ],
+        [
+          "p_liuyang",
+          "paper_p_liuyang_2",
+          "field_sec"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_069_P",
+      "query": "网络安全实践研讨会的主办机构是哪个？",
+      "pattern": "P",
+      "anchor_id": "venue_sec",
+      "anchor_name": "网络安全实践研讨会",
+      "target_type": "institution",
+      "gold_relations": [
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_pc"
+      ],
+      "gold_paths": [
+        [
+          "venue_sec",
+          "inst_pc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_070_J2",
+      "query": "论文《面向跨域目标检测的计算机视觉研究》发表于的会议主办方是哪个机构？",
+      "pattern": "J2",
+      "anchor_id": "paper_p_wangqiang_2",
+      "anchor_name": "面向跨域目标检测的计算机视觉研究",
+      "target_type": "institution",
+      "gold_relations": [
+        "发表于",
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_sz"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_wangqiang_2",
+          "venue_vision",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_071_Q",
+      "query": "赵磊的导师的合作者就职于哪个机构？",
+      "pattern": "Q",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_sz"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "p_chenjing",
+          "inst_ln"
+        ],
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "p_lina",
+          "inst_ln"
+        ],
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "p_wangqiang",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_072_E",
+      "query": "与李娜合作过的学者获得了什么奖项？",
+      "pattern": "E",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "award",
+      "gold_relations": [
+        "合作关系",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_gd",
+        "award_ln",
+        "award_ny",
+        "award_sc",
+        "award_yc"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "p_zhangwei",
+          "award_ny"
+        ],
+        [
+          "p_lina",
+          "p_sunyue",
+          "award_ln"
+        ],
+        [
+          "p_lina",
+          "p_zhouhang",
+          "award_yc"
+        ],
+        [
+          "p_lina",
+          "p_wangqiang",
+          "award_sc"
+        ],
+        [
+          "p_lina",
+          "p_liuyang",
+          "award_gd"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_073_E",
+      "query": "与陈静合作过的学者获得了什么奖项？",
+      "pattern": "E",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "award",
+      "gold_relations": [
+        "合作关系",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ny",
+        "award_sc",
+        "award_yc"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "award_ny"
+        ],
+        [
+          "p_chenjing",
+          "p_hejun",
+          "award_sc"
+        ],
+        [
+          "p_chenjing",
+          "p_zhouhang",
+          "award_yc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_074_P",
+      "query": "软件工程案例大会的主办机构是哪个？",
+      "pattern": "P",
+      "anchor_id": "venue_se",
+      "anchor_name": "软件工程案例大会",
+      "target_type": "institution",
+      "gold_relations": [
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_zh"
+      ],
+      "gold_paths": [
+        [
+          "venue_se",
+          "inst_zh"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_075_L",
+      "query": "陈静的导师研究什么领域？",
+      "pattern": "L",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "field",
+      "gold_relations": [
+        "导师",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_kg"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_076_A",
+      "query": "孙悦就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "A",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "city",
+      "gold_relations": [
+        "就职于",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_dg"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "inst_dg",
+          "city_dg"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_077_Q",
+      "query": "周航的导师的合作者就职于哪个机构？",
+      "pattern": "Q",
+      "anchor_id": "p_zhouhang",
+      "anchor_name": "周航",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_dg",
+        "inst_pc",
+        "inst_sz",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_zhouhang",
+          "p_lina",
+          "p_zhangwei",
+          "inst_zn"
+        ],
+        [
+          "p_zhouhang",
+          "p_lina",
+          "p_sunyue",
+          "inst_dg"
+        ],
+        [
+          "p_zhouhang",
+          "p_lina",
+          "p_wangqiang",
+          "inst_sz"
+        ],
+        [
+          "p_zhouhang",
+          "p_lina",
+          "p_liuyang",
+          "inst_pc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_078_A",
+      "query": "赵磊就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "A",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "city",
+      "gold_relations": [
+        "就职于",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_gz"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "inst_zn",
+          "city_gz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_079_E",
+      "query": "与张伟合作过的学者获得了什么奖项？",
+      "pattern": "E",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "award",
+      "gold_relations": [
+        "合作关系",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ln",
+        "award_sc",
+        "award_yc",
+        "award_zj"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "p_chenjing",
+          "award_ln"
+        ],
+        [
+          "p_zhangwei",
+          "p_zhaolei",
+          "award_zj"
+        ],
+        [
+          "p_zhangwei",
+          "p_lina",
+          "award_yc"
+        ],
+        [
+          "p_zhangwei",
+          "p_wangqiang",
+          "award_sc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_080_J",
+      "query": "论文《基于细粒度视觉识别的计算机视觉方法》发表于哪个会议或期刊？",
+      "pattern": "J",
+      "anchor_id": "paper_p_wangqiang_1",
+      "anchor_name": "基于细粒度视觉识别的计算机视觉方法",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_vision"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_wangqiang_1",
+          "venue_vision"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_081_J",
+      "query": "论文《基于知识图谱多跳推理的知识图谱方法》发表于哪个会议或期刊？",
+      "pattern": "J",
+      "anchor_id": "paper_p_zhangwei_1",
+      "anchor_name": "基于知识图谱多跳推理的知识图谱方法",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_ai"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_zhangwei_1",
+          "venue_ai"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_082_B",
+      "query": "赵磊的导师就职于哪个机构？",
+      "pattern": "B",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "inst_zn"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_083_G",
+      "query": "与孙悦合作过的学者就职于哪个机构？",
+      "pattern": "G",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "institution",
+      "gold_relations": [
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_sz"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "p_lina",
+          "inst_ln"
+        ],
+        [
+          "p_sunyue",
+          "p_wuting",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_084_C",
+      "query": "刘洋发表的论文发表于哪个会议或期刊？",
+      "pattern": "C",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表论文",
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_sec"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "paper_p_liuyang_1",
+          "venue_sec"
+        ],
+        [
+          "p_liuyang",
+          "paper_p_liuyang_2",
+          "venue_sec"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_085_B",
+      "query": "郑凯的导师就职于哪个机构？",
+      "pattern": "B",
+      "anchor_id": "p_zhengkai",
+      "anchor_name": "郑凯",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_sz"
+      ],
+      "gold_paths": [
+        [
+          "p_zhengkai",
+          "p_wangqiang",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_086_G",
+      "query": "与王强合作过的学者就职于哪个机构？",
+      "pattern": "G",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "institution",
+      "gold_relations": [
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_sz",
+        "inst_zh",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_wangqiang",
+          "p_lina",
+          "inst_ln"
+        ],
+        [
+          "p_wangqiang",
+          "p_wuting",
+          "inst_sz"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhengkai",
+          "inst_zh"
+        ],
+        [
+          "p_wangqiang",
+          "p_zhangwei",
+          "inst_zn"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_087_D",
+      "query": "李娜发表的论文主要研究什么主题？",
+      "pattern": "D",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "field",
+      "gold_relations": [
+        "发表论文",
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_dm"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "paper_p_lina_1",
+          "field_dm"
+        ],
+        [
+          "p_lina",
+          "paper_p_lina_2",
+          "field_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_088_E",
+      "query": "与赵磊合作过的学者获得了什么奖项？",
+      "pattern": "E",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "award",
+      "gold_relations": [
+        "合作关系",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ny",
+        "award_yc"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "award_ny"
+        ],
+        [
+          "p_zhaolei",
+          "p_zhouhang",
+          "award_yc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_089_K",
+      "query": "机器学习前沿论坛的主办机构位于哪个城市？",
+      "pattern": "K",
+      "anchor_id": "venue_ml",
+      "anchor_name": "机器学习前沿论坛",
+      "target_type": "city",
+      "gold_relations": [
+        "主办方",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_fs"
+      ],
+      "gold_paths": [
+        [
+          "venue_ml",
+          "inst_fs",
+          "city_fs"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_090_D",
+      "query": "陈静发表的论文主要研究什么主题？",
+      "pattern": "D",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "field",
+      "gold_relations": [
+        "发表论文",
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_nlp"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "paper_p_chenjing_1",
+          "field_nlp"
+        ],
+        [
+          "p_chenjing",
+          "paper_p_chenjing_2",
+          "field_nlp"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_091_C",
+      "query": "赵磊发表的论文发表于哪个会议或期刊？",
+      "pattern": "C",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表论文",
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_ai"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "paper_p_zhaolei_1",
+          "venue_ai"
+        ],
+        [
+          "p_zhaolei",
+          "paper_p_zhaolei_2",
+          "venue_ai"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_092_I",
+      "query": "论文《面向跨域目标检测的计算机视觉研究》的主题是什么？",
+      "pattern": "I",
+      "anchor_id": "paper_p_wangqiang_2",
+      "anchor_name": "面向跨域目标检测的计算机视觉研究",
+      "target_type": "field",
+      "gold_relations": [
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_cv"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_wangqiang_2",
+          "field_cv"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_093_P",
+      "query": "中国人工智能大会的主办机构是哪个？",
+      "pattern": "P",
+      "anchor_id": "venue_ai",
+      "anchor_name": "中国人工智能大会",
+      "target_type": "institution",
+      "gold_relations": [
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "venue_ai",
+          "inst_zn"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_094_O",
+      "query": "刘洋研究什么领域？",
+      "pattern": "O",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "field",
+      "gold_relations": [
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_sec"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "field_sec"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_095_L",
+      "query": "赵磊的导师研究什么领域？",
+      "pattern": "L",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "field",
+      "gold_relations": [
+        "导师",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_kg"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_096_K",
+      "query": "视觉计算学报的主办机构位于哪个城市？",
+      "pattern": "K",
+      "anchor_id": "venue_vision",
+      "anchor_name": "视觉计算学报",
+      "target_type": "city",
+      "gold_relations": [
+        "主办方",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_sz"
+      ],
+      "gold_paths": [
+        [
+          "venue_vision",
+          "inst_sz",
+          "city_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_097_N",
+      "query": "陈静获得了什么奖项？",
+      "pattern": "N",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "award",
+      "gold_relations": [
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_ln"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "award_ln"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_098_P",
+      "query": "语言处理前沿会议的主办机构是哪个？",
+      "pattern": "P",
+      "anchor_id": "venue_nlp",
+      "anchor_name": "语言处理前沿会议",
+      "target_type": "institution",
+      "gold_relations": [
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_zs"
+      ],
+      "gold_paths": [
+        [
+          "venue_nlp",
+          "inst_zs"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_099_D",
+      "query": "张伟发表的论文主要研究什么主题？",
+      "pattern": "D",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "field",
+      "gold_relations": [
+        "发表论文",
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_kg"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "paper_p_zhangwei_1",
+          "field_kg"
+        ],
+        [
+          "p_zhangwei",
+          "paper_p_zhangwei_2",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_100_I",
+      "query": "论文《基于细粒度视觉识别的计算机视觉方法》的主题是什么？",
+      "pattern": "I",
+      "anchor_id": "paper_p_wangqiang_1",
+      "anchor_name": "基于细粒度视觉识别的计算机视觉方法",
+      "target_type": "field",
+      "gold_relations": [
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_cv"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_wangqiang_1",
+          "field_cv"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_101_F",
+      "query": "与张伟合作过的学者研究什么领域？",
+      "pattern": "F",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "field",
+      "gold_relations": [
+        "合作关系",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_cv",
+        "field_dm",
+        "field_kg",
+        "field_nlp"
+      ],
+      "gold_paths": [
+        [
+          "p_zhangwei",
+          "p_chenjing",
+          "field_nlp"
+        ],
+        [
+          "p_zhangwei",
+          "p_zhaolei",
+          "field_kg"
+        ],
+        [
+          "p_zhangwei",
+          "p_lina",
+          "field_dm"
+        ],
+        [
+          "p_zhangwei",
+          "p_wangqiang",
+          "field_cv"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_102_J",
+      "query": "论文《面向时序知识图谱补全的知识图谱研究》发表于哪个会议或期刊？",
+      "pattern": "J",
+      "anchor_id": "paper_p_zhangwei_2",
+      "anchor_name": "面向时序知识图谱补全的知识图谱研究",
+      "target_type": "venue",
+      "gold_relations": [
+        "发表于"
+      ],
+      "gold_answers": [
+        "venue_ai"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_zhangwei_2",
+          "venue_ai"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_103_A",
+      "query": "刘洋就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "A",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "city",
+      "gold_relations": [
+        "就职于",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_sz"
+      ],
+      "gold_paths": [
+        [
+          "p_liuyang",
+          "inst_pc",
+          "city_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_104_G",
+      "query": "与赵磊合作过的学者就职于哪个机构？",
+      "pattern": "G",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "institution",
+      "gold_relations": [
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "p_zhangwei",
+          "inst_zn"
+        ],
+        [
+          "p_zhaolei",
+          "p_zhouhang",
+          "inst_ln"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_105_J2",
+      "query": "论文《面向时序知识图谱补全的知识图谱研究》发表于的会议主办方是哪个机构？",
+      "pattern": "J2",
+      "anchor_id": "paper_p_zhangwei_2",
+      "anchor_name": "面向时序知识图谱补全的知识图谱研究",
+      "target_type": "institution",
+      "gold_relations": [
+        "发表于",
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_zhangwei_2",
+          "venue_ai",
+          "inst_zn"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_106_O",
+      "query": "陈静研究什么领域？",
+      "pattern": "O",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "field",
+      "gold_relations": [
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_nlp"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "field_nlp"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_107_D",
+      "query": "赵磊发表的论文主要研究什么主题？",
+      "pattern": "D",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "field",
+      "gold_relations": [
+        "发表论文",
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_kg"
+      ],
+      "gold_paths": [
+        [
+          "p_zhaolei",
+          "paper_p_zhaolei_1",
+          "field_kg"
+        ],
+        [
+          "p_zhaolei",
+          "paper_p_zhaolei_2",
+          "field_kg"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_108_M",
+      "query": "与李娜合作过的学者发表了哪篇论文？",
+      "pattern": "M",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "paper",
+      "gold_relations": [
+        "合作关系",
+        "发表论文"
+      ],
+      "gold_answers": [
+        "paper_p_liuyang_1",
+        "paper_p_liuyang_2",
+        "paper_p_sunyue_1",
+        "paper_p_sunyue_2",
+        "paper_p_wangqiang_1",
+        "paper_p_wangqiang_2",
+        "paper_p_zhangwei_1",
+        "paper_p_zhangwei_2",
+        "paper_p_zhouhang_1",
+        "paper_p_zhouhang_2"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "p_zhangwei",
+          "paper_p_zhangwei_1"
+        ],
+        [
+          "p_lina",
+          "p_zhangwei",
+          "paper_p_zhangwei_2"
+        ],
+        [
+          "p_lina",
+          "p_sunyue",
+          "paper_p_sunyue_1"
+        ],
+        [
+          "p_lina",
+          "p_sunyue",
+          "paper_p_sunyue_2"
+        ],
+        [
+          "p_lina",
+          "p_zhouhang",
+          "paper_p_zhouhang_1"
+        ],
+        [
+          "p_lina",
+          "p_zhouhang",
+          "paper_p_zhouhang_2"
+        ],
+        [
+          "p_lina",
+          "p_wangqiang",
+          "paper_p_wangqiang_1"
+        ],
+        [
+          "p_lina",
+          "p_wangqiang",
+          "paper_p_wangqiang_2"
+        ],
+        [
+          "p_lina",
+          "p_liuyang",
+          "paper_p_liuyang_1"
+        ],
+        [
+          "p_lina",
+          "p_liuyang",
+          "paper_p_liuyang_2"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_109_A",
+      "query": "李娜就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "A",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "city",
+      "gold_relations": [
+        "就职于",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_gz"
+      ],
+      "gold_paths": [
+        [
+          "p_lina",
+          "inst_ln",
+          "city_gz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_110_Q",
+      "query": "陈静的导师的合作者就职于哪个机构？",
+      "pattern": "Q",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_sz",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "p_zhaolei",
+          "inst_zn"
+        ],
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "p_lina",
+          "inst_ln"
+        ],
+        [
+          "p_chenjing",
+          "p_zhangwei",
+          "p_wangqiang",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_111_Q",
+      "query": "孙悦的导师的合作者就职于哪个机构？",
+      "pattern": "Q",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "institution",
+      "gold_relations": [
+        "导师",
+        "合作关系",
+        "就职于"
+      ],
+      "gold_answers": [
+        "inst_ln",
+        "inst_pc",
+        "inst_sz",
+        "inst_zn"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "p_lina",
+          "p_zhangwei",
+          "inst_zn"
+        ],
+        [
+          "p_sunyue",
+          "p_lina",
+          "p_zhouhang",
+          "inst_ln"
+        ],
+        [
+          "p_sunyue",
+          "p_lina",
+          "p_wangqiang",
+          "inst_sz"
+        ],
+        [
+          "p_sunyue",
+          "p_lina",
+          "p_liuyang",
+          "inst_pc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_112_H",
+      "query": "周航的导师获得了什么奖项？",
+      "pattern": "H",
+      "anchor_id": "p_zhouhang",
+      "anchor_name": "周航",
+      "target_type": "award",
+      "gold_relations": [
+        "导师",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_yc"
+      ],
+      "gold_paths": [
+        [
+          "p_zhouhang",
+          "p_lina",
+          "award_yc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_113_J2",
+      "query": "论文《面向可解释数据挖掘的数据挖掘研究》发表于的会议主办方是哪个机构？",
+      "pattern": "J2",
+      "anchor_id": "paper_p_lina_2",
+      "anchor_name": "面向可解释数据挖掘的数据挖掘研究",
+      "target_type": "institution",
+      "gold_relations": [
+        "发表于",
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_dg"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_lina_2",
+          "venue_data",
+          "inst_dg"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_114_I",
+      "query": "论文《面向可解释数据挖掘的数据挖掘研究》的主题是什么？",
+      "pattern": "I",
+      "anchor_id": "paper_p_lina_2",
+      "anchor_name": "面向可解释数据挖掘的数据挖掘研究",
+      "target_type": "field",
+      "gold_relations": [
+        "论文主题"
+      ],
+      "gold_answers": [
+        "field_dm"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_lina_2",
+          "field_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_115_J2",
+      "query": "论文《基于细粒度视觉识别的计算机视觉方法》发表于的会议主办方是哪个机构？",
+      "pattern": "J2",
+      "anchor_id": "paper_p_wangqiang_1",
+      "anchor_name": "基于细粒度视觉识别的计算机视觉方法",
+      "target_type": "institution",
+      "gold_relations": [
+        "发表于",
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_sz"
+      ],
+      "gold_paths": [
+        [
+          "paper_p_wangqiang_1",
+          "venue_vision",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_116_K",
+      "query": "中国人工智能大会的主办机构位于哪个城市？",
+      "pattern": "K",
+      "anchor_id": "venue_ai",
+      "anchor_name": "中国人工智能大会",
+      "target_type": "city",
+      "gold_relations": [
+        "主办方",
+        "位于"
+      ],
+      "gold_answers": [
+        "city_gz"
+      ],
+      "gold_paths": [
+        [
+          "venue_ai",
+          "inst_zn",
+          "city_gz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_117_H",
+      "query": "吴婷的导师获得了什么奖项？",
+      "pattern": "H",
+      "anchor_id": "p_wuting",
+      "anchor_name": "吴婷",
+      "target_type": "award",
+      "gold_relations": [
+        "导师",
+        "获得奖项"
+      ],
+      "gold_answers": [
+        "award_sc"
+      ],
+      "gold_paths": [
+        [
+          "p_wuting",
+          "p_wangqiang",
+          "award_sc"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_118_L",
+      "query": "周航的导师研究什么领域？",
+      "pattern": "L",
+      "anchor_id": "p_zhouhang",
+      "anchor_name": "周航",
+      "target_type": "field",
+      "gold_relations": [
+        "导师",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_dm"
+      ],
+      "gold_paths": [
+        [
+          "p_zhouhang",
+          "p_lina",
+          "field_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_119_L",
+      "query": "孙悦的导师研究什么领域？",
+      "pattern": "L",
+      "anchor_id": "p_sunyue",
+      "anchor_name": "孙悦",
+      "target_type": "field",
+      "gold_relations": [
+        "导师",
+        "研究领域"
+      ],
+      "gold_answers": [
+        "field_dm"
+      ],
+      "gold_paths": [
+        [
+          "p_sunyue",
+          "p_lina",
+          "field_dm"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "ans_120_P",
+      "query": "视觉计算学报的主办机构是哪个？",
+      "pattern": "P",
+      "anchor_id": "venue_vision",
+      "anchor_name": "视觉计算学报",
+      "target_type": "institution",
+      "gold_relations": [
+        "主办方"
+      ],
+      "gold_answers": [
+        "inst_sz"
+      ],
+      "gold_paths": [
+        [
+          "venue_vision",
+          "inst_sz"
+        ]
+      ],
+      "answerable": true,
+      "split": "test"
+    },
+    {
+      "id": "unans_01",
+      "query": "语言处理前沿会议获得了什么奖项？",
+      "pattern": "U_type_mismatch",
+      "anchor_id": "venue_nlp",
+      "anchor_name": "语言处理前沿会议",
+      "target_type": "award",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "dev"
+    },
+    {
+      "id": "unans_02",
+      "query": "软件工程案例大会获得了什么奖项？",
+      "pattern": "U_type_mismatch",
+      "anchor_id": "venue_se",
+      "anchor_name": "软件工程案例大会",
+      "target_type": "award",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "dev"
+    },
+    {
+      "id": "unans_03",
+      "query": "李娜获得的奖励位于哪个城市？",
+      "pattern": "U_hard_reward_city",
+      "anchor_id": "p_lina",
+      "anchor_name": "李娜",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "dev"
+    },
+    {
+      "id": "unans_04",
+      "query": "羊城数据科学奖位于哪个城市？",
+      "pattern": "U_no_path_award",
+      "anchor_id": "award_yc",
+      "anchor_name": "羊城数据科学奖",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "dev"
+    },
+    {
+      "id": "unans_05",
+      "query": "研究自然语言处理的导师是谁？",
+      "pattern": "U_no_path_field",
+      "anchor_id": "field_nlp",
+      "anchor_name": "自然语言处理",
+      "target_type": "person",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_06",
+      "query": "研究知识图谱的导师是谁？",
+      "pattern": "U_no_path_field",
+      "anchor_id": "field_kg",
+      "anchor_name": "知识图谱",
+      "target_type": "person",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_07",
+      "query": "论文《基于知识图谱多跳推理的知识图谱方法》的作者就职于哪个机构？",
+      "pattern": "U_hard_missing_author_edge",
+      "anchor_id": "paper_p_zhangwei_1",
+      "anchor_name": "基于知识图谱多跳推理的知识图谱方法",
+      "target_type": "institution",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_08",
+      "query": "网络安全实践研讨会获得了什么奖项？",
+      "pattern": "U_type_mismatch",
+      "anchor_id": "venue_sec",
+      "anchor_name": "网络安全实践研讨会",
+      "target_type": "award",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_09",
+      "query": "谢楠就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "U_missing_entity",
+      "anchor_id": "",
+      "anchor_name": "谢楠",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_10",
+      "query": "穗城人工智能奖位于哪个城市？",
+      "pattern": "U_no_path_award",
+      "anchor_id": "award_sc",
+      "anchor_name": "穗城人工智能奖",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_11",
+      "query": "岭南优秀论文奖位于哪个城市？",
+      "pattern": "U_no_path_award",
+      "anchor_id": "award_ln",
+      "anchor_name": "岭南优秀论文奖",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_12",
+      "query": "高远就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "U_missing_entity",
+      "anchor_id": "",
+      "anchor_name": "高远",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_13",
+      "query": "珠江技术创新奖位于哪个城市？",
+      "pattern": "U_no_path_award",
+      "anchor_id": "award_zj",
+      "anchor_name": "珠江技术创新奖",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_14",
+      "query": "论文《基于高维数据聚类的数据挖掘方法》的作者就职于哪个机构？",
+      "pattern": "U_hard_missing_author_edge",
+      "anchor_id": "paper_p_lina_1",
+      "anchor_name": "基于高维数据聚类的数据挖掘方法",
+      "target_type": "institution",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_15",
+      "query": "中国人工智能大会获得了什么奖项？",
+      "pattern": "U_type_mismatch",
+      "anchor_id": "venue_ai",
+      "anchor_name": "中国人工智能大会",
+      "target_type": "award",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_16",
+      "query": "许晴就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "U_missing_entity",
+      "anchor_id": "",
+      "anchor_name": "许晴",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_17",
+      "query": "陈静获得的奖励位于哪个城市？",
+      "pattern": "U_hard_reward_city",
+      "anchor_id": "p_chenjing",
+      "anchor_name": "陈静",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_18",
+      "query": "研究网络安全的导师是谁？",
+      "pattern": "U_no_path_field",
+      "anchor_id": "field_sec",
+      "anchor_name": "网络安全",
+      "target_type": "person",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_19",
+      "query": "论文《基于细粒度视觉识别的计算机视觉方法》的作者就职于哪个机构？",
+      "pattern": "U_hard_missing_author_edge",
+      "anchor_id": "paper_p_wangqiang_1",
+      "anchor_name": "基于细粒度视觉识别的计算机视觉方法",
+      "target_type": "institution",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_20",
+      "query": "刘洋获得的奖励位于哪个城市？",
+      "pattern": "U_hard_reward_city",
+      "anchor_id": "p_liuyang",
+      "anchor_name": "刘洋",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_21",
+      "query": "王强获得的奖励位于哪个城市？",
+      "pattern": "U_hard_reward_city",
+      "anchor_id": "p_wangqiang",
+      "anchor_name": "王强",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_22",
+      "query": "论文《面向跨域目标检测的计算机视觉研究》的作者就职于哪个机构？",
+      "pattern": "U_hard_missing_author_edge",
+      "anchor_id": "paper_p_wangqiang_2",
+      "anchor_name": "面向跨域目标检测的计算机视觉研究",
+      "target_type": "institution",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_23",
+      "query": "南粤青年科技奖位于哪个城市？",
+      "pattern": "U_no_path_award",
+      "anchor_id": "award_ny",
+      "anchor_name": "南粤青年科技奖",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_24",
+      "query": "研究软件工程的导师是谁？",
+      "pattern": "U_no_path_field",
+      "anchor_id": "field_se",
+      "anchor_name": "软件工程",
+      "target_type": "person",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_25",
+      "query": "林峰就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "U_missing_entity",
+      "anchor_id": "",
+      "anchor_name": "林峰",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_26",
+      "query": "机器学习前沿论坛获得了什么奖项？",
+      "pattern": "U_type_mismatch",
+      "anchor_id": "venue_ml",
+      "anchor_name": "机器学习前沿论坛",
+      "target_type": "award",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_27",
+      "query": "广东软件工程奖位于哪个城市？",
+      "pattern": "U_no_path_award",
+      "anchor_id": "award_gd",
+      "anchor_name": "广东软件工程奖",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_28",
+      "query": "赵磊获得的奖励位于哪个城市？",
+      "pattern": "U_hard_reward_city",
+      "anchor_id": "p_zhaolei",
+      "anchor_name": "赵磊",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_29",
+      "query": "论文《面向时序知识图谱补全的知识图谱研究》的作者就职于哪个机构？",
+      "pattern": "U_hard_missing_author_edge",
+      "anchor_id": "paper_p_zhangwei_2",
+      "anchor_name": "面向时序知识图谱补全的知识图谱研究",
+      "target_type": "institution",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_30",
+      "query": "研究机器学习的导师是谁？",
+      "pattern": "U_no_path_field",
+      "anchor_id": "field_ml",
+      "anchor_name": "机器学习",
+      "target_type": "person",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_31",
+      "query": "视觉计算学报获得了什么奖项？",
+      "pattern": "U_type_mismatch",
+      "anchor_id": "venue_vision",
+      "anchor_name": "视觉计算学报",
+      "target_type": "award",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_32",
+      "query": "李明就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "U_missing_entity",
+      "anchor_id": "",
+      "anchor_name": "李明",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_33",
+      "query": "张伟获得的奖励位于哪个城市？",
+      "pattern": "U_hard_reward_city",
+      "anchor_id": "p_zhangwei",
+      "anchor_name": "张伟",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_34",
+      "query": "研究计算机视觉的导师是谁？",
+      "pattern": "U_no_path_field",
+      "anchor_id": "field_cv",
+      "anchor_name": "计算机视觉",
+      "target_type": "person",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_35",
+      "query": "论文《面向可解释数据挖掘的数据挖掘研究》的作者就职于哪个机构？",
+      "pattern": "U_hard_missing_author_edge",
+      "anchor_id": "paper_p_lina_2",
+      "anchor_name": "面向可解释数据挖掘的数据挖掘研究",
+      "target_type": "institution",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    },
+    {
+      "id": "unans_36",
+      "query": "黄磊就职于哪个机构，该机构位于哪个城市？",
+      "pattern": "U_missing_entity",
+      "anchor_id": "",
+      "anchor_name": "黄磊",
+      "target_type": "city",
+      "gold_relations": [],
+      "gold_answers": [],
+      "gold_paths": [],
+      "answerable": false,
+      "split": "test"
+    }
+  ]
+}
